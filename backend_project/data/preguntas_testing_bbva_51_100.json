@@ -1,0 +1,486 @@
+[
+  {
+    "id": 46,
+    "question": "¿Cuál es el objetivo principal de las pruebas unitarias?",
+    "options": {
+      "A": "Ejecución completa y cobertura de al menos 80%",
+      "B": "Verificar el funcionamiento de un componente individual en aislamiento mediante test doubles",
+      "C": "Son responsables de su ejecución",
+      "D": "100% pass y 100% flujos relevantes"
+    },
+    "correct": "B"
+  },
+  {
+    "id": 47,
+    "question": "¿Cuáles son los umbrales de éxito para las pruebas unitarias?",
+    "options": {
+      "A": "Son responsables de su ejecución",
+      "B": "100% pass y 100% flujos relevantes",
+      "C": "Ejecución completa y cobertura de al menos 80%",
+      "D": "Asegurar que cambios recientes no introdujeron defectos en funcionalidades existentes"
+    },
+    "correct": "C"
+  },
+  {
+    "id": 48,
+    "question": "¿Qué rol tiene el equipo de desarrollo en las pruebas de integración?",
+    "options": {
+      "A": "100% pass y 100% flujos relevantes",
+      "B": "Asegurar que cambios recientes no introdujeron defectos en funcionalidades existentes",
+      "C": "En versiones menores y parches obligatoriamente, y en versiones mayores si hay dependencia de funcionalidades existentes",
+      "D": "Son responsables de su ejecución"
+    },
+    "correct": "D"
+  },
+  {
+    "id": 49,
+    "question": "¿Cuál es el umbral de éxito en las pruebas de integración?",
+    "options": {
+      "A": "100% pass y 100% flujos relevantes",
+      "B": "Asegurar que cambios recientes no introdujeron defectos en funcionalidades existentes",
+      "C": "En versiones menores y parches obligatoriamente, y en versiones mayores si hay dependencia de funcionalidades existentes",
+      "D": "PO para nuevos desarrollos o Service Owner para mantenimientos"
+    },
+    "correct": "A"
+  },
+  {
+    "id": 50,
+    "question": "¿Cuál es la finalidad de las pruebas de regresión?",
+    "options": {
+      "A": "En versiones menores y parches obligatoriamente, y en versiones mayores si hay dependencia de funcionalidades existentes",
+      "B": "Asegurar que cambios recientes no introdujeron defectos en funcionalidades existentes",
+      "C": "PO para nuevos desarrollos o Service Owner para mantenimientos",
+      "D": "El Product Owner, el equipo de desarrollo y QA testers"
+    },
+    "correct": "B"
+  },
+  {
+    "id": 51,
+    "question": "¿En qué situaciones son obligatorias las pruebas de regresión?",
+    "options": {
+      "A": "PO para nuevos desarrollos o Service Owner para mantenimientos",
+      "B": "El Product Owner, el equipo de desarrollo y QA testers",
+      "C": "En versiones menores y parches obligatoriamente, y en versiones mayores si hay dependencia de funcionalidades existentes",
+      "D": "Bloquea el proceso de liberación hasta que el Product Owner dé su aprobación"
+    },
+    "correct": "C"
+  },
+  {
+    "id": 52,
+    "question": "¿Qué roles aseguran la correcta ejecución de pruebas de regresión?",
+    "options": {
+      "A": "El Product Owner, el equipo de desarrollo y QA testers",
+      "B": "Bloquea el proceso de liberación hasta que el Product Owner dé su aprobación",
+      "C": "Identificar vulnerabilidades y asegurar datos y sistemas contra ataques y accesos no autorizados",
+      "D": "PO para nuevos desarrollos o Service Owner para mantenimientos"
+    },
+    "correct": "D"
+  },
+  {
+    "id": 53,
+    "question": "¿Quiénes ejecutan y validan las pruebas de aceptación?",
+    "options": {
+      "A": "El Product Owner, el equipo de desarrollo y QA testers",
+      "B": "Bloquea el proceso de liberación hasta que el Product Owner dé su aprobación",
+      "C": "Identificar vulnerabilidades y asegurar datos y sistemas contra ataques y accesos no autorizados",
+      "D": "Para desarrollos propios categorizados como críticos desde el punto de vista de la seguridad"
+    },
+    "correct": "A"
+  },
+  {
+    "id": 54,
+    "question": "¿Cuál es la consecuencia de no ejecutar o tener resultados insatisfactorios en pruebas de aceptación?",
+    "options": {
+      "A": "Identificar vulnerabilidades y asegurar datos y sistemas contra ataques y accesos no autorizados",
+      "B": "Bloquea el proceso de liberación hasta que el Product Owner dé su aprobación",
+      "C": "Para desarrollos propios categorizados como críticos desde el punto de vista de la seguridad",
+      "D": "Revisiones técnicas para detectar vulnerabilidades que afecten la confidencialidad, integridad o disponibilidad de los datos y activos"
+    },
+    "correct": "B"
+  },
+  {
+    "id": 55,
+    "question": "¿Cuál es el propósito de las pruebas de seguridad?",
+    "options": {
+      "A": "Para desarrollos propios categorizados como críticos desde el punto de vista de la seguridad",
+      "B": "Revisiones técnicas para detectar vulnerabilidades que afecten la confidencialidad, integridad o disponibilidad de los datos y activos",
+      "C": "Identificar vulnerabilidades y asegurar datos y sistemas contra ataques y accesos no autorizados",
+      "D": "Que la parte visual y las interacciones funcionan correctamente: botones, navegación, claridad de información, etc."
+    },
+    "correct": "C"
+  },
+  {
+    "id": 56,
+    "question": "¿En qué casos son obligatorias las pruebas de seguridad?",
+    "options": {
+      "A": "Revisiones técnicas para detectar vulnerabilidades que afecten la confidencialidad, integridad o disponibilidad de los datos y activos",
+      "B": "Que la parte visual y las interacciones funcionan correctamente: botones, navegación, claridad de información, etc.",
+      "C": "Cuando la aplicación tenga interfaz de usuario",
+      "D": "Para desarrollos propios categorizados como críticos desde el punto de vista de la seguridad"
+    },
+    "correct": "D"
+  },
+  {
+    "id": 57,
+    "question": "¿Qué es el Hacking Ético según la norma?",
+    "options": {
+      "A": "Revisiones técnicas para detectar vulnerabilidades que afecten la confidencialidad, integridad o disponibilidad de los datos y activos",
+      "B": "Que la parte visual y las interacciones funcionan correctamente: botones, navegación, claridad de información, etc.",
+      "C": "Cuando la aplicación tenga interfaz de usuario",
+      "D": "Evaluar la rapidez, estabilidad y capacidad del software bajo diferentes condiciones"
+    },
+    "correct": "A"
+  },
+  {
+    "id": 58,
+    "question": "¿Qué se revisa en las pruebas de interfaz de usuario?",
+    "options": {
+      "A": "Cuando la aplicación tenga interfaz de usuario",
+      "B": "Que la parte visual y las interacciones funcionan correctamente: botones, navegación, claridad de información, etc.",
+      "C": "Evaluar la rapidez, estabilidad y capacidad del software bajo diferentes condiciones",
+      "D": "Deployment Quality (DQ/Red Team) ejecuta y PO o SO aseguran su correcta ejecución"
+    },
+    "correct": "B"
+  },
+  {
+    "id": 59,
+    "question": "¿Cuándo son obligatorias las pruebas de interfaz de usuario?",
+    "options": {
+      "A": "Evaluar la rapidez, estabilidad y capacidad del software bajo diferentes condiciones",
+      "B": "Deployment Quality (DQ/Red Team) ejecuta y PO o SO aseguran su correcta ejecución",
+      "C": "Cuando la aplicación tenga interfaz de usuario",
+      "D": "Porque estas pruebas son obligatorias para software crítico y su falta compromete la capacidad y estabilidad del sistema"
+    },
+    "correct": "C"
+  },
+  {
+    "id": 60,
+    "question": "¿Cuál es el propósito de las pruebas de rendimiento/capacidad?",
+    "options": {
+      "A": "Deployment Quality (DQ/Red Team) ejecuta y PO o SO aseguran su correcta ejecución",
+      "B": "Porque estas pruebas son obligatorias para software crítico y su falta compromete la capacidad y estabilidad del sistema",
+      "C": "Identificar y corregir problemas del software para que aplicaciones web y móviles sean accesibles a personas con discapacidades",
+      "D": "Evaluar la rapidez, estabilidad y capacidad del software bajo diferentes condiciones"
+    },
+    "correct": "D"
+  },
+  {
+    "id": 61,
+    "question": "¿Qué roles se involucran en la ejecución de pruebas de rendimiento?",
+    "options": {
+      "A": "Deployment Quality (DQ/Red Team) ejecuta y PO o SO aseguran su correcta ejecución",
+      "B": "Porque estas pruebas son obligatorias para software crítico y su falta compromete la capacidad y estabilidad del sistema",
+      "C": "Identificar y corregir problemas del software para que aplicaciones web y móviles sean accesibles a personas con discapacidades",
+      "D": "Para desarrollos propios que estén dentro del alcance de la Ley y Reglamento de Accesibilidad y creen o modifiquen una interfaz de usuario"
+    },
+    "correct": "A"
+  },
+  {
+    "id": 62,
+    "question": "¿Por qué la falta de ejecución o resultados insatisfactorios en pruebas de rendimiento bloquea el proceso de construcción y despliegue?",
+    "options": {
+      "A": "Identificar y corregir problemas del software para que aplicaciones web y móviles sean accesibles a personas con discapacidades",
+      "B": "Porque estas pruebas son obligatorias para software crítico y su falta compromete la capacidad y estabilidad del sistema",
+      "C": "Para desarrollos propios que estén dentro del alcance de la Ley y Reglamento de Accesibilidad y creen o modifiquen una interfaz de usuario",
+      "D": "Porque la accesibilidad es un requisito legal y su ausencia puede impedir que el software sea inclusivo"
+    },
+    "correct": "B"
+  },
+  {
+    "id": 63,
+    "question": "¿Cuál es la finalidad de las pruebas de accesibilidad?",
+    "options": {
+      "A": "Para desarrollos propios que estén dentro del alcance de la Ley y Reglamento de Accesibilidad y creen o modifiquen una interfaz de usuario",
+      "B": "Porque la accesibilidad es un requisito legal y su ausencia puede impedir que el software sea inclusivo",
+      "C": "Identificar y corregir problemas del software para que aplicaciones web y móviles sean accesibles a personas con discapacidades",
+      "D": "Confirmar que el software se comporta como se espera en producción, que no hubo problemas durante el despliegue y que cumple los requerimientos"
+    },
+    "correct": "C"
+  },
+  {
+    "id": 64,
+    "question": "¿En qué casos son obligatorias las pruebas de accesibilidad?",
+    "options": {
+      "A": "Porque la accesibilidad es un requisito legal y su ausencia puede impedir que el software sea inclusivo",
+      "B": "Confirmar que el software se comporta como se espera en producción, que no hubo problemas durante el despliegue y que cumple los requerimientos",
+      "C": "Porque el código ya está desplegado en producción",
+      "D": "Para desarrollos propios que estén dentro del alcance de la Ley y Reglamento de Accesibilidad y creen o modifiquen una interfaz de usuario"
+    },
+    "correct": "D"
+  },
+  {
+    "id": 65,
+    "question": "¿Por qué las pruebas de accesibilidad bloquean el proceso de despliegue incluso si no están en el pipeline CI/CD?",
+    "options": {
+      "A": "Porque la accesibilidad es un requisito legal y su ausencia puede impedir que el software sea inclusivo",
+      "B": "Confirmar que el software se comporta como se espera en producción, que no hubo problemas durante el despliegue y que cumple los requerimientos",
+      "C": "Porque el código ya está desplegado en producción",
+      "D": "DEV y shapers ejecutan, y PO o SO aseguran la correcta ejecución"
+    },
+    "correct": "A"
+  },
+  {
+    "id": 66,
+    "question": "¿Cuál es el objetivo de la verificación postproducción?",
+    "options": {
+      "A": "Porque el código ya está desplegado en producción",
+      "B": "Confirmar que el software se comporta como se espera en producción, que no hubo problemas durante el despliegue y que cumple los requerimientos",
+      "C": "DEV y shapers ejecutan, y PO o SO aseguran la correcta ejecución",
+      "D": "Debe registrarse y darse prioridad alta para su resolución"
+    },
+    "correct": "B"
+  },
+  {
+    "id": 67,
+    "question": "¿Por qué la verificación postproducción no bloquea el pipeline de CI/CD?",
+    "options": {
+      "A": "DEV y shapers ejecutan, y PO o SO aseguran la correcta ejecución",
+      "B": "Debe registrarse y darse prioridad alta para su resolución",
+      "C": "Porque el código ya está desplegado en producción",
+      "D": "Porque garantizan la calidad y seguridad del software y protegen la confianza del cliente"
+    },
+    "correct": "C"
+  },
+  {
+    "id": 68,
+    "question": "¿Quiénes participan en la verificación postproducción?",
+    "options": {
+      "A": "Debe registrarse y darse prioridad alta para su resolución",
+      "B": "Porque garantizan la calidad y seguridad del software y protegen la confianza del cliente",
+      "C": "Resaltan la importancia del testing como pilar fundamental para la calidad del software",
+      "D": "DEV y shapers ejecutan, y PO o SO aseguran la correcta ejecución"
+    },
+    "correct": "D"
+  },
+  {
+    "id": 69,
+    "question": "¿Qué se debe hacer con una ‘no conformidad grave’ detectada durante la verificación postproducción?",
+    "options": {
+      "A": "Debe registrarse y darse prioridad alta para su resolución",
+      "B": "Porque garantizan la calidad y seguridad del software y protegen la confianza del cliente",
+      "C": "Resaltan la importancia del testing como pilar fundamental para la calidad del software",
+      "D": "Ideación y evaluación de requerimientos, diseño, desarrollo, pruebas E2E, delegación al BEx y gestión de cambios"
+    },
+    "correct": "A"
+  },
+  {
+    "id": 70,
+    "question": "¿Por qué es importante detectar defectos tempranamente mediante pruebas estáticas y dinámicas?",
+    "options": {
+      "A": "Resaltan la importancia del testing como pilar fundamental para la calidad del software",
+      "B": "Porque garantizan la calidad y seguridad del software y protegen la confianza del cliente",
+      "C": "Ideación y evaluación de requerimientos, diseño, desarrollo, pruebas E2E, delegación al BEx y gestión de cambios",
+      "D": "Definir claramente los criterios de aceptación y los requisitos de calidad y seguridad"
+    },
+    "correct": "B"
+  },
+  {
+    "id": 71,
+    "question": "¿Qué efecto tienen las diversas tipologías y obligatoriedad de pruebas en el Grupo BBVA?",
+    "options": {
+      "A": "Ideación y evaluación de requerimientos, diseño, desarrollo, pruebas E2E, delegación al BEx y gestión de cambios",
+      "B": "Definir claramente los criterios de aceptación y los requisitos de calidad y seguridad",
+      "C": "Resaltan la importancia del testing como pilar fundamental para la calidad del software",
+      "D": "Construir componentes, realizar pruebas unitarias, definir casos de prueba, ambientar y ejecutar las pruebas, actualizar el plan de pruebas"
+    },
+    "correct": "C"
+  },
+  {
+    "id": 72,
+    "question": "¿Qué macroprocesos componen el Proceso de Creación E2E?",
+    "options": {
+      "A": "Definir claramente los criterios de aceptación y los requisitos de calidad y seguridad",
+      "B": "Construir componentes, realizar pruebas unitarias, definir casos de prueba, ambientar y ejecutar las pruebas, actualizar el plan de pruebas",
+      "C": "Despliegue en calidad, ambientación y generación de datos, ejecución de pruebas funcionales y técnicas, resolución de defectos, Vo.Bo. de pruebas y automatización",
+      "D": "Ideación y evaluación de requerimientos, diseño, desarrollo, pruebas E2E, delegación al BEx y gestión de cambios"
+    },
+    "correct": "D"
+  },
+  {
+    "id": 73,
+    "question": "¿Qué criterios se deben definir en la fase de Ideación y Evaluación de Requerimientos para preparar el testing?",
+    "options": {
+      "A": "Definir claramente los criterios de aceptación y los requisitos de calidad y seguridad",
+      "B": "Construir componentes, realizar pruebas unitarias, definir casos de prueba, ambientar y ejecutar las pruebas, actualizar el plan de pruebas",
+      "C": "Despliegue en calidad, ambientación y generación de datos, ejecución de pruebas funcionales y técnicas, resolución de defectos, Vo.Bo. de pruebas y automatización",
+      "D": "HAD NextGen, ACIS e IA"
+    },
+    "correct": "A"
+  },
+  {
+    "id": 74,
+    "question": "¿Cuál es la responsabilidad del equipo de desarrollo en la fase de desarrollo del proceso E2E?",
+    "options": {
+      "A": "Despliegue en calidad, ambientación y generación de datos, ejecución de pruebas funcionales y técnicas, resolución de defectos, Vo.Bo. de pruebas y automatización",
+      "B": "Construir componentes, realizar pruebas unitarias, definir casos de prueba, ambientar y ejecutar las pruebas, actualizar el plan de pruebas",
+      "C": "HAD NextGen, ACIS e IA",
+      "D": "Representa el valor de la calidad del software y se obtiene del informe generado durante la ejecución de pruebas E2E"
+    },
+    "correct": "B"
+  },
+  {
+    "id": 75,
+    "question": "¿Qué incluye la fase de Pruebas E2E del proceso de creación?",
+    "options": {
+      "A": "HAD NextGen, ACIS e IA",
+      "B": "Representa el valor de la calidad del software y se obtiene del informe generado durante la ejecución de pruebas E2E",
+      "C": "Despliegue en calidad, ambientación y generación de datos, ejecución de pruebas funcionales y técnicas, resolución de defectos, Vo.Bo. de pruebas y automatización",
+      "D": "Porque se prioriza la automatización para asegurar eficiencia y calidad en las pruebas E2E"
+    },
+    "correct": "C"
+  },
+  {
+    "id": 76,
+    "question": "¿Qué herramientas se mencionan para la automatización de pruebas E2E?",
+    "options": {
+      "A": "Representa el valor de la calidad del software y se obtiene del informe generado durante la ejecución de pruebas E2E",
+      "B": "Porque se prioriza la automatización para asegurar eficiencia y calidad en las pruebas E2E",
+      "C": "Se asegura la evidencia del correcto funcionamiento del software y se delega la funcionalidad productiva a equipos BEx",
+      "D": "HAD NextGen, ACIS e IA"
+    },
+    "correct": "D"
+  },
+  {
+    "id": 77,
+    "question": "¿Qué representa el RMP (Riesgo Mitigado por Pruebas) y dónde se obtiene?",
+    "options": {
+      "A": "Representa el valor de la calidad del software y se obtiene del informe generado durante la ejecución de pruebas E2E",
+      "B": "Porque se prioriza la automatización para asegurar eficiencia y calidad en las pruebas E2E",
+      "C": "Se asegura la evidencia del correcto funcionamiento del software y se delega la funcionalidad productiva a equipos BEx",
+      "D": "Instalar la funcionalidad en ambientes productivos, validar la implantación y realizar la verificación postproducción"
+    },
+    "correct": "A"
+  },
+  {
+    "id": 78,
+    "question": "¿Por qué deben los casos de pruebas E2E priorizar la automatización?",
+    "options": {
+      "A": "Se asegura la evidencia del correcto funcionamiento del software y se delega la funcionalidad productiva a equipos BEx",
+      "B": "Porque se prioriza la automatización para asegurar eficiencia y calidad en las pruebas E2E",
+      "C": "Instalar la funcionalidad en ambientes productivos, validar la implantación y realizar la verificación postproducción",
+      "D": "Fechas, maquetas, ligas de Jira, casos de pruebas, defectos y evidencias"
+    },
+    "correct": "B"
+  },
+  {
+    "id": 79,
+    "question": "¿Qué se asegura al delegar al BEx en el proceso E2E?",
+    "options": {
+      "A": "Instalar la funcionalidad en ambientes productivos, validar la implantación y realizar la verificación postproducción",
+      "B": "Fechas, maquetas, ligas de Jira, casos de pruebas, defectos y evidencias",
+      "C": "Se asegura la evidencia del correcto funcionamiento del software y se delega la funcionalidad productiva a equipos BEx",
+      "D": "Componentes simulados que sustituyen los componentes reales para aislar el componente bajo prueba"
+    },
+    "correct": "C"
+  },
+  {
+    "id": 80,
+    "question": "¿Cuál es el objetivo de la fase de Gestión de Cambios?",
+    "options": {
+      "A": "Fechas, maquetas, ligas de Jira, casos de pruebas, defectos y evidencias",
+      "B": "Componentes simulados que sustituyen los componentes reales para aislar el componente bajo prueba",
+      "C": "Las pruebas unitarias validan componentes individuales en aislamiento y las de integración validan la interacción entre módulos",
+      "D": "Instalar la funcionalidad en ambientes productivos, validar la implantación y realizar la verificación postproducción"
+    },
+    "correct": "D"
+  },
+  {
+    "id": 81,
+    "question": "¿Qué se debe incluir en las diferentes pestañas del C204 para asegurar trazabilidad?",
+    "options": {
+      "A": "Fechas, maquetas, ligas de Jira, casos de pruebas, defectos y evidencias",
+      "B": "Componentes simulados que sustituyen los componentes reales para aislar el componente bajo prueba",
+      "C": "Las pruebas unitarias validan componentes individuales en aislamiento y las de integración validan la interacción entre módulos",
+      "D": "Se detecta un error pero se comprueba que no era real"
+    },
+    "correct": "A"
+  },
+  {
+    "id": 82,
+    "question": "¿Qué son los test doubles y con qué finalidad se utilizan en las pruebas unitarias?",
+    "options": {
+      "A": "Las pruebas unitarias validan componentes individuales en aislamiento y las de integración validan la interacción entre módulos",
+      "B": "Componentes simulados que sustituyen los componentes reales para aislar el componente bajo prueba",
+      "C": "Se detecta un error pero se comprueba que no era real",
+      "D": "Confirmar el error pero decidir que su impacto es mínimo o tolerable y documentarlo"
+    },
+    "correct": "B"
+  },
+  {
+    "id": 83,
+    "question": "¿Cuál es la principal diferencia entre pruebas unitarias y de integración?",
+    "options": {
+      "A": "Se detecta un error pero se comprueba que no era real",
+      "B": "Confirmar el error pero decidir que su impacto es mínimo o tolerable y documentarlo",
+      "C": "Las pruebas unitarias validan componentes individuales en aislamiento y las de integración validan la interacción entre módulos",
+      "D": "Deben eliminarse tras finalizar las pruebas según la fase de destrucción de información"
+    },
+    "correct": "C"
+  },
+  {
+    "id": 84,
+    "question": "¿Qué significa un ‘falso positivo’ en el contexto de la gestión de errores?",
+    "options": {
+      "A": "Confirmar el error pero decidir que su impacto es mínimo o tolerable y documentarlo",
+      "B": "Deben eliminarse tras finalizar las pruebas según la fase de destrucción de información",
+      "C": "Registrar el defecto en Jira, determinar la criticidad y gestionarlo",
+      "D": "Se detecta un error pero se comprueba que no era real"
+    },
+    "correct": "D"
+  },
+  {
+    "id": 85,
+    "question": "¿Qué implica asumir un error en la gestión de defectos?",
+    "options": {
+      "A": "Confirmar el error pero decidir que su impacto es mínimo o tolerable y documentarlo",
+      "B": "Deben eliminarse tras finalizar las pruebas según la fase de destrucción de información",
+      "C": "Registrar el defecto en Jira, determinar la criticidad y gestionarlo",
+      "D": "Después de que el software ha sido desplegado en producción"
+    },
+    "correct": "A"
+  },
+  {
+    "id": 86,
+    "question": "¿Qué requisitos se deben cumplir para eliminar los datos reales usados en pruebas?",
+    "options": {
+      "A": "Registrar el defecto en Jira, determinar la criticidad y gestionarlo",
+      "B": "Deben eliminarse tras finalizar las pruebas según la fase de destrucción de información",
+      "C": "Después de que el software ha sido desplegado en producción",
+      "D": "Las tablas 1 y 2 de la Norma de Testing"
+    },
+    "correct": "B"
+  },
+  {
+    "id": 87,
+    "question": "¿Qué deben hacer los roles implicados cuando un resultado no esperado genera un defecto?",
+    "options": {
+      "A": "Después de que el software ha sido desplegado en producción",
+      "B": "Las tablas 1 y 2 de la Norma de Testing",
+      "C": "Registrar el defecto en Jira, determinar la criticidad y gestionarlo",
+      "D": "Para evaluar el estado o calidad del software y el riesgo de usarlo, ya que el software es propenso a errores"
+    },
+    "correct": "C"
+  },
+  {
+    "id": 88,
+    "question": "¿En qué momento del SDLC se realiza la verificación postproducción?",
+    "options": {
+      "A": "Las tablas 1 y 2 de la Norma de Testing",
+      "B": "Para evaluar el estado o calidad del software y el riesgo de usarlo, ya que el software es propenso a errores",
+      "C": "Verificación y validación",
+      "D": "Después de que el software ha sido desplegado en producción"
+    },
+    "correct": "D"
+  },
+  {
+    "id": 89,
+    "question": "¿Qué normas o regulaciones se deben consultar para detalles de la obligatoriedad de las pruebas según tipo de código y criticidad DORA?",
+    "options": {
+      "A": "Las tablas 1 y 2 de la Norma de Testing",
+      "B": "Para evaluar el estado o calidad del software y el riesgo de usarlo, ya que el software es propenso a errores",
+      "C": "Verificación y validación",
+      "D": "Comprobar que el software fue desarrollado conforme a sus requisitos funcionales y no funcionales"
+    },
+    "correct": "A"
+  }
+]

@@ -1,0 +1,77 @@
+# Root .gitignore for a repo with a Node backend and a Vue 3 (Vite) frontend
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build output
+dist/
+build/
+/.vite/
+
+# Environment files
+.env
+.env.*.local
+.env.local
+
+# Logs
+/logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+
+# Runtime files
+*.pid
+*.seed
+*.pid.lock
+
+# Optional npm cache
+/.npm
+/.eslintcache
+
+# Coverage
+/coverage
+.nyc_output
+
+# macOS
+.DS_Store
+
+# VSCode
+.vscode/
+
+# IDEs
+*.sublime-project
+*.sublime-workspace
+.idea/
+*.iml
+
+# System files
+Thumbs.db
+
+# Local env and temp
+local.env
+*.local
+tmp/
+temp/
+
+# Lockfiles: keep lockfiles in repo (do not ignore package-lock.json / yarn.lock / pnpm-lock.yaml)
+# If you prefer not to commit lockfiles, uncomment the following lines
+## package-lock.json
+## yarn.lock
+## pnpm-lock.yaml
+
+# Frontend specific (Vite + Vue)
+/frontend_project/node_modules/
+/frontend_project/dist/
+/.vite/
+
+# Backend specific
+/backend_project/node_modules/
+/backend_project/dist/
+
+# Other
+*.log
+*.tgz

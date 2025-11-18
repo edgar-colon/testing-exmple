@@ -1,0 +1,497 @@
+[
+  {
+    "id": 1,
+    "question": "¿Por qué es necesario el testing?",
+    "options": {
+      "A": "Para evaluar el estado o calidad del software y el riesgo de usarlo, ya que el software es propenso a errores",
+      "B": "Verificación y validación",
+      "C": "Comprobar que el software fue desarrollado conforme a sus requisitos funcionales y no funcionales",
+      "D": "Que el software cubre las necesidades del cliente o usuario"
+    },
+    "correct": "A"
+  },
+  {
+    "id": 2,
+    "question": "¿Qué fases componen un proceso de testing completo?",
+    "options": {
+      "A": "Comprobar que el software fue desarrollado conforme a sus requisitos funcionales y no funcionales",
+      "B": "Verificación y validación",
+      "C": "Que el software cubre las necesidades del cliente o usuario",
+      "D": "La Norma de testing del Grupo BBVA"
+    },
+    "correct": "B"
+  },
+  {
+    "id": 3,
+    "question": "¿Cuál es el objetivo de la fase de verificación?",
+    "options": {
+      "A": "Que el software cubre las necesidades del cliente o usuario",
+      "B": "La Norma de testing del Grupo BBVA",
+      "C": "Comprobar que el software fue desarrollado conforme a sus requisitos funcionales y no funcionales",
+      "D": "Comprender y aplicar los principios y directrices de la Norma de testing de BBVA para asegurar la calidad, seguridad y cumplimiento normativo del software"
+    },
+    "correct": "C"
+  },
+  {
+    "id": 4,
+    "question": "¿Qué se revisa en la fase de validación?",
+    "options": {
+      "A": "La Norma de testing del Grupo BBVA",
+      "B": "Comprender y aplicar los principios y directrices de la Norma de testing de BBVA para asegurar la calidad, seguridad y cumplimiento normativo del software",
+      "C": "Encontrar defectos probando caminos alternos y situaciones de error, no solo casos de éxito",
+      "D": "Que el software cubre las necesidades del cliente o usuario"
+    },
+    "correct": "D"
+  },
+  {
+    "id": 5,
+    "question": "El proceso de testing no es opcional para BBVA; ¿qué norma obliga a pasar exhaustivos procesos de testing?",
+    "options": {
+      "A": "La Norma de testing del Grupo BBVA",
+      "B": "Comprender y aplicar los principios y directrices de la Norma de testing de BBVA para asegurar la calidad, seguridad y cumplimiento normativo del software",
+      "C": "Encontrar defectos probando caminos alternos y situaciones de error, no solo casos de éxito",
+      "D": "Establecer los principios y directrices que rigen el proceso de testing en el Grupo BBVA para asegurar el cumplimiento de regulaciones y estándares"
+    },
+    "correct": "A"
+  },
+  {
+    "id": 6,
+    "question": "¿Cuál es el objetivo general del curso?",
+    "options": {
+      "A": "Encontrar defectos probando caminos alternos y situaciones de error, no solo casos de éxito",
+      "B": "Comprender y aplicar los principios y directrices de la Norma de testing de BBVA para asegurar la calidad, seguridad y cumplimiento normativo del software",
+      "C": "Establecer los principios y directrices que rigen el proceso de testing en el Grupo BBVA para asegurar el cumplimiento de regulaciones y estándares",
+      "D": "Garantizar un nivel adecuado de calidad y seguridad, asegurar cumplimiento de requisitos esperados y prevenir la introducción de defectos"
+    },
+    "correct": "B"
+  },
+  {
+    "id": 7,
+    "question": "¿Qué se busca durante el proceso de testing en cuanto a defectos?",
+    "options": {
+      "A": "Establecer los principios y directrices que rigen el proceso de testing en el Grupo BBVA para asegurar el cumplimiento de regulaciones y estándares",
+      "B": "Garantizar un nivel adecuado de calidad y seguridad, asegurar cumplimiento de requisitos esperados y prevenir la introducción de defectos",
+      "C": "Encontrar defectos probando caminos alternos y situaciones de error, no solo casos de éxito",
+      "D": "Se aplica al testing del software en los sistemas tecnológicos para que funcionen de manera efectiva, segura y alineada con los objetivos estratégicos"
+    },
+    "correct": "C"
+  },
+  {
+    "id": 8,
+    "question": "¿Qué objetivo tiene la Norma de Testing?",
+    "options": {
+      "A": "Garantizar un nivel adecuado de calidad y seguridad, asegurar cumplimiento de requisitos esperados y prevenir la introducción de defectos",
+      "B": "Se aplica al testing del software en los sistemas tecnológicos para que funcionen de manera efectiva, segura y alineada con los objetivos estratégicos",
+      "C": "Desarrollos propios de BBVA y componentes de software de terceros integrados en desarrollos propios",
+      "D": "Establecer los principios y directrices que rigen el proceso de testing en el Grupo BBVA para asegurar el cumplimiento de regulaciones y estándares"
+    },
+    "correct": "D"
+  },
+  {
+    "id": 9,
+    "question": "¿Cuáles son los objetivos que busca asegurar la Norma de Testing?",
+    "options": {
+      "A": "Garantizar un nivel adecuado de calidad y seguridad, asegurar cumplimiento de requisitos esperados y prevenir la introducción de defectos",
+      "B": "Se aplica al testing del software en los sistemas tecnológicos para que funcionen de manera efectiva, segura y alineada con los objetivos estratégicos",
+      "C": "Desarrollos propios de BBVA y componentes de software de terceros integrados en desarrollos propios",
+      "D": "Principio de prevalencia legal y regulatoria"
+    },
+    "correct": "A"
+  },
+  {
+    "id": 10,
+    "question": "¿Cuál es el alcance de la norma de testing?",
+    "options": {
+      "A": "Desarrollos propios de BBVA y componentes de software de terceros integrados en desarrollos propios",
+      "B": "Se aplica al testing del software en los sistemas tecnológicos para que funcionen de manera efectiva, segura y alineada con los objetivos estratégicos",
+      "C": "Principio de prevalencia legal y regulatoria",
+      "D": "Principio de concurrencia o solapamiento"
+    },
+    "correct": "B"
+  },
+  {
+    "id": 11,
+    "question": "¿Cuáles son los dos tipos principales de software que abarca la norma?",
+    "options": {
+      "A": "Principio de prevalencia legal y regulatoria",
+      "B": "Principio de concurrencia o solapamiento",
+      "C": "Desarrollos propios de BBVA y componentes de software de terceros integrados en desarrollos propios",
+      "D": "Principio de viabilidad técnica"
+    },
+    "correct": "C"
+  },
+  {
+    "id": 12,
+    "question": "¿Qué principio establece que en caso de conflictos entre varias regulaciones se aplica la de mayor rango?",
+    "options": {
+      "A": "Principio de concurrencia o solapamiento",
+      "B": "Principio de viabilidad técnica",
+      "C": "Principio de viabilidad económica",
+      "D": "Principio de prevalencia legal y regulatoria"
+    },
+    "correct": "D"
+  },
+  {
+    "id": 13,
+    "question": "¿Qué principio indica aplicar la regulación más restrictiva cuando hay solapamiento entre normas?",
+    "options": {
+      "A": "Principio de concurrencia o solapamiento",
+      "B": "Principio de viabilidad técnica",
+      "C": "Principio de viabilidad económica",
+      "D": "Principio de proporcionalidad basado en riesgo o criticidad"
+    },
+    "correct": "A"
+  },
+  {
+    "id": 14,
+    "question": "¿Qué principio se aplica cuando no es técnicamente viable ejecutar una prueba?",
+    "options": {
+      "A": "Principio de viabilidad económica",
+      "B": "Principio de viabilidad técnica",
+      "C": "Principio de proporcionalidad basado en riesgo o criticidad",
+      "D": "Principio de máxima automatización"
+    },
+    "correct": "B"
+  },
+  {
+    "id": 15,
+    "question": "¿Qué principio se aplica cuando no es económicamente viable ejecutar un tipo de prueba?",
+    "options": {
+      "A": "Principio de proporcionalidad basado en riesgo o criticidad",
+      "B": "Principio de máxima automatización",
+      "C": "Principio de viabilidad económica",
+      "D": "Principio de desplazamiento a la izquierda o shift-left"
+    },
+    "correct": "C"
+  },
+  {
+    "id": 16,
+    "question": "¿Cuál principio sugiere que el nivel de rigurosidad del testing depende del riesgo o criticidad del sistema?",
+    "options": {
+      "A": "Principio de máxima automatización",
+      "B": "Principio de desplazamiento a la izquierda o shift-left",
+      "C": "Debe probarse previamente sin importar su versión o naturaleza",
+      "D": "Principio de proporcionalidad basado en riesgo o criticidad"
+    },
+    "correct": "D"
+  },
+  {
+    "id": 17,
+    "question": "¿Qué principio prioriza la creación de pruebas automáticas frente a procedimientos manuales?",
+    "options": {
+      "A": "Principio de máxima automatización",
+      "B": "Principio de desplazamiento a la izquierda o shift-left",
+      "C": "Debe probarse previamente sin importar su versión o naturaleza",
+      "D": "Validar que la solución implementada cumple los requerimientos funcionales y no funcionales y verificar que cumple los estándares internos de operación y seguridad"
+    },
+    "correct": "A"
+  },
+  {
+    "id": 18,
+    "question": "¿Qué principio indica que el testing debe hacerse desde fases tempranas del SDLC?",
+    "options": {
+      "A": "Debe probarse previamente sin importar su versión o naturaleza",
+      "B": "Principio de desplazamiento a la izquierda o shift-left",
+      "C": "Validar que la solución implementada cumple los requerimientos funcionales y no funcionales y verificar que cumple los estándares internos de operación y seguridad",
+      "D": "Formalizar y asegurar los controles tecnológicos mediante un checklist que verifica productos y tipos de pruebas"
+    },
+    "correct": "B"
+  },
+  {
+    "id": 19,
+    "question": "Según las directrices de la norma, ¿qué se debe hacer con todo software antes de su pase a producción?",
+    "options": {
+      "A": "Validar que la solución implementada cumple los requerimientos funcionales y no funcionales y verificar que cumple los estándares internos de operación y seguridad",
+      "B": "Formalizar y asegurar los controles tecnológicos mediante un checklist que verifica productos y tipos de pruebas",
+      "C": "Debe probarse previamente sin importar su versión o naturaleza",
+      "D": "El C204"
+    },
+    "correct": "C"
+  },
+  {
+    "id": 20,
+    "question": "¿Qué objetivos persiguen las pruebas antes de la puesta en producción?",
+    "options": {
+      "A": "Formalizar y asegurar los controles tecnológicos mediante un checklist que verifica productos y tipos de pruebas",
+      "B": "El C204",
+      "C": "Requerimiento, pruebas diseñadas y ejecutadas, resultados de las pruebas e identificador del cambio",
+      "D": "Validar que la solución implementada cumple los requerimientos funcionales y no funcionales y verificar que cumple los estándares internos de operación y seguridad"
+    },
+    "correct": "D"
+  },
+  {
+    "id": 21,
+    "question": "¿Cuál es el objetivo del checklist de validación técnica en Systems Engineering?",
+    "options": {
+      "A": "Formalizar y asegurar los controles tecnológicos mediante un checklist que verifica productos y tipos de pruebas",
+      "B": "El C204",
+      "C": "Requerimiento, pruebas diseñadas y ejecutadas, resultados de las pruebas e identificador del cambio",
+      "D": "Consolidar la estrategia de pruebas que garantice el cumplimiento de la Norma y asegurar la cobertura de requisitos críticos o relevantes"
+    },
+    "correct": "A"
+  },
+  {
+    "id": 22,
+    "question": "¿Qué documento se utiliza en México como formato estándar para la matriz de casos de prueba y su trazabilidad?",
+    "options": {
+      "A": "Requerimiento, pruebas diseñadas y ejecutadas, resultados de las pruebas e identificador del cambio",
+      "B": "El C204",
+      "C": "Consolidar la estrategia de pruebas que garantice el cumplimiento de la Norma y asegurar la cobertura de requisitos críticos o relevantes",
+      "D": "El App Owner principal y los App Owners de servicios N2 participantes"
+    },
+    "correct": "B"
+  },
+  {
+    "id": 23,
+    "question": "Menciona la información clave que debe registrarse para la trazabilidad del requerimiento.",
+    "options": {
+      "A": "Consolidar la estrategia de pruebas que garantice el cumplimiento de la Norma y asegurar la cobertura de requisitos críticos o relevantes",
+      "B": "El App Owner principal y los App Owners de servicios N2 participantes",
+      "C": "Requerimiento, pruebas diseñadas y ejecutadas, resultados de las pruebas e identificador del cambio",
+      "D": "Un flujo funcional cuya falla haría que el servicio pierda su principal cometido"
+    },
+    "correct": "C"
+  },
+  {
+    "id": 24,
+    "question": "¿Cuál es el propósito del Plan de Pruebas Estratégico?",
+    "options": {
+      "A": "El App Owner principal y los App Owners de servicios N2 participantes",
+      "B": "Un flujo funcional cuya falla haría que el servicio pierda su principal cometido",
+      "C": "Afecta a sistemas con etiquetas CIDA o marcas de relevancia",
+      "D": "Consolidar la estrategia de pruebas que garantice el cumplimiento de la Norma y asegurar la cobertura de requisitos críticos o relevantes"
+    },
+    "correct": "D"
+  },
+  {
+    "id": 25,
+    "question": "¿Quiénes deben generar y mantener actualizado el Plan de Pruebas Estratégico durante todo el SDLC?",
+    "options": {
+      "A": "El App Owner principal y los App Owners de servicios N2 participantes",
+      "B": "Un flujo funcional cuya falla haría que el servicio pierda su principal cometido",
+      "C": "Afecta a sistemas con etiquetas CIDA o marcas de relevancia",
+      "D": "Invertir mayores esfuerzos en términos de profundidad, volumen de pruebas y frecuencia"
+    },
+    "correct": "A"
+  },
+  {
+    "id": 26,
+    "question": "¿Qué se considera una “operativa relevante” en un servicio?",
+    "options": {
+      "A": "Afecta a sistemas con etiquetas CIDA o marcas de relevancia",
+      "B": "Un flujo funcional cuya falla haría que el servicio pierda su principal cometido",
+      "C": "Invertir mayores esfuerzos en términos de profundidad, volumen de pruebas y frecuencia",
+      "D": "En entornos previos seguros y separados de producción"
+    },
+    "correct": "B"
+  },
+  {
+    "id": 27,
+    "question": "¿Cuál de las siguientes características forma parte de las consideraciones para determinar una operativa relevante?",
+    "options": {
+      "A": "Invertir mayores esfuerzos en términos de profundidad, volumen de pruebas y frecuencia",
+      "B": "En entornos previos seguros y separados de producción",
+      "C": "Afecta a sistemas con etiquetas CIDA o marcas de relevancia",
+      "D": "Enmascaramiento o anonimización, seguridad equivalente, tiempo limitado y cumplimiento de la Norma de Tratamiento de la Información"
+    },
+    "correct": "C"
+  },
+  {
+    "id": 28,
+    "question": "¿Cuál debe ser el enfoque de testing para operativas relevantes?",
+    "options": {
+      "A": "En entornos previos seguros y separados de producción",
+      "B": "Enmascaramiento o anonimización, seguridad equivalente, tiempo limitado y cumplimiento de la Norma de Tratamiento de la Información",
+      "C": "Cuando la ejecución se interrumpe por defectos o mala configuración, o cuando termina pero el resultado no es el esperado",
+      "D": "Invertir mayores esfuerzos en términos de profundidad, volumen de pruebas y frecuencia"
+    },
+    "correct": "D"
+  },
+  {
+    "id": 29,
+    "question": "Según la directriz de entornos de ejecución de pruebas, ¿dónde deben ejecutarse las pruebas?",
+    "options": {
+      "A": "En entornos previos seguros y separados de producción",
+      "B": "Enmascaramiento o anonimización, seguridad equivalente, tiempo limitado y cumplimiento de la Norma de Tratamiento de la Información",
+      "C": "Cuando la ejecución se interrumpe por defectos o mala configuración, o cuando termina pero el resultado no es el esperado",
+      "D": "Se puede corregir, marcar como falso positivo o asumirlo"
+    },
+    "correct": "A"
+  },
+  {
+    "id": 30,
+    "question": "¿Cuáles son las medidas obligatorias si se usan datos reales en entornos de pruebas?",
+    "options": {
+      "A": "Cuando la ejecución se interrumpe por defectos o mala configuración, o cuando termina pero el resultado no es el esperado",
+      "B": "Enmascaramiento o anonimización, seguridad equivalente, tiempo limitado y cumplimiento de la Norma de Tratamiento de la Información",
+      "C": "Se puede corregir, marcar como falso positivo o asumirlo",
+      "D": "Se genera deuda técnica"
+    },
+    "correct": "B"
+  },
+  {
+    "id": 31,
+    "question": "¿Cuándo se considera un caso de prueba insatisfactorio o con errores?",
+    "options": {
+      "A": "Se puede corregir, marcar como falso positivo o asumirlo",
+      "B": "Se genera deuda técnica",
+      "C": "Cuando la ejecución se interrumpe por defectos o mala configuración, o cuando termina pero el resultado no es el esperado",
+      "D": "El Product Owner o el Service Owner en mantenimientos"
+    },
+    "correct": "C"
+  },
+  {
+    "id": 32,
+    "question": "¿Cómo se gestiona un error detectado durante una prueba?",
+    "options": {
+      "A": "Se genera deuda técnica",
+      "B": "El Product Owner o el Service Owner en mantenimientos",
+      "C": "El software se vuelve inestable y puede causar incidentes productivos",
+      "D": "Se puede corregir, marcar como falso positivo o asumirlo"
+    },
+    "correct": "D"
+  },
+  {
+    "id": 33,
+    "question": "¿Qué ocurre si se libera software con errores no gestionados?",
+    "options": {
+      "A": "Se genera deuda técnica",
+      "B": "El Product Owner o el Service Owner en mantenimientos",
+      "C": "El software se vuelve inestable y puede causar incidentes productivos",
+      "D": "Mínimo 3 meses o las últimas 10 ejecuciones, lo que ocurra primero"
+    },
+    "correct": "A"
+  },
+  {
+    "id": 34,
+    "question": "¿Quién es responsable final de la deuda técnica?",
+    "options": {
+      "A": "El software se vuelve inestable y puede causar incidentes productivos",
+      "B": "El Product Owner o el Service Owner en mantenimientos",
+      "C": "Mínimo 3 meses o las últimas 10 ejecuciones, lo que ocurra primero",
+      "D": "Mínimo 12 meses"
+    },
+    "correct": "B"
+  },
+  {
+    "id": 35,
+    "question": "¿Cuál es la consecuencia de acumular deuda técnica?",
+    "options": {
+      "A": "Mínimo 3 meses o las últimas 10 ejecuciones, lo que ocurra primero",
+      "B": "Mínimo 12 meses",
+      "C": "El software se vuelve inestable y puede causar incidentes productivos",
+      "D": "El Service Owner y los App Owners"
+    },
+    "correct": "C"
+  },
+  {
+    "id": 36,
+    "question": "Según la directriz de evidencias de pruebas, ¿cuál es el tiempo mínimo de retención general de evidencias?",
+    "options": {
+      "A": "Mínimo 12 meses",
+      "B": "El Service Owner y los App Owners",
+      "C": "Análisis de composición de software, análisis estático de seguridad y verificación de firmas de integridad",
+      "D": "Mínimo 3 meses o las últimas 10 ejecuciones, lo que ocurra primero"
+    },
+    "correct": "D"
+  },
+  {
+    "id": 37,
+    "question": "¿Cuál es el tiempo mínimo de retención para evidencias bajo DORA o SOX?",
+    "options": {
+      "A": "Mínimo 12 meses",
+      "B": "El Service Owner y los App Owners",
+      "C": "Análisis de composición de software, análisis estático de seguridad y verificación de firmas de integridad",
+      "D": "Pruebas unitarias, pruebas de integración, pruebas de regresión, análisis estático de calidad y rendimiento, análisis estático de seguridad, pruebas de aceptación y verificaciones postproducción"
+    },
+    "correct": "A"
+  },
+  {
+    "id": 38,
+    "question": "¿Quiénes son responsables de gestionar de manera segura los permisos y almacenamiento de evidencias?",
+    "options": {
+      "A": "Análisis de composición de software, análisis estático de seguridad y verificación de firmas de integridad",
+      "B": "El Service Owner y los App Owners",
+      "C": "Pruebas unitarias, pruebas de integración, pruebas de regresión, análisis estático de calidad y rendimiento, análisis estático de seguridad, pruebas de aceptación y verificaciones postproducción",
+      "D": "Para desarrollos propios de BBVA categorizados como críticos por disponibilidad según DORA"
+    },
+    "correct": "B"
+  },
+  {
+    "id": 39,
+    "question": "¿Qué pruebas deben aplicarse a los componentes de software de terceros para evitar riesgos?",
+    "options": {
+      "A": "Pruebas unitarias, pruebas de integración, pruebas de regresión, análisis estático de calidad y rendimiento, análisis estático de seguridad, pruebas de aceptación y verificaciones postproducción",
+      "B": "Para desarrollos propios de BBVA categorizados como críticos por disponibilidad según DORA",
+      "C": "Análisis de composición de software, análisis estático de seguridad y verificación de firmas de integridad",
+      "D": "Eventos automatizados que provocan la interrupción del pipeline de CI/CD en desarrollos críticos bajo DORA o en alcance de SOX"
+    },
+    "correct": "C"
+  },
+  {
+    "id": 40,
+    "question": "¿Cuáles son las pruebas obligatorias para todos los desarrollos propios de BBVA?",
+    "options": {
+      "A": "Para desarrollos propios de BBVA categorizados como críticos por disponibilidad según DORA",
+      "B": "Eventos automatizados que provocan la interrupción del pipeline de CI/CD en desarrollos críticos bajo DORA o en alcance de SOX",
+      "C": "El equipo de desarrollo, el Release Manager y el App Owner",
+      "D": "Pruebas unitarias, pruebas de integración, pruebas de regresión, análisis estático de calidad y rendimiento, análisis estático de seguridad, pruebas de aceptación y verificaciones postproducción"
+    },
+    "correct": "D"
+  },
+  {
+    "id": 41,
+    "question": "Según la norma, ¿en qué casos son obligatorias las pruebas de rendimiento/capacidad?",
+    "options": {
+      "A": "Para desarrollos propios de BBVA categorizados como críticos por disponibilidad según DORA",
+      "B": "Eventos automatizados que provocan la interrupción del pipeline de CI/CD en desarrollos críticos bajo DORA o en alcance de SOX",
+      "C": "El equipo de desarrollo, el Release Manager y el App Owner",
+      "D": "Certificar que todos los requerimientos han sido probados y que se cumplen los criterios de aceptación definidos"
+    },
+    "correct": "A"
+  },
+  {
+    "id": 42,
+    "question": "¿Qué son los comportamientos bloqueantes y en qué contexto se aplican?",
+    "options": {
+      "A": "El equipo de desarrollo, el Release Manager y el App Owner",
+      "B": "Eventos automatizados que provocan la interrupción del pipeline de CI/CD en desarrollos críticos bajo DORA o en alcance de SOX",
+      "C": "Certificar que todos los requerimientos han sido probados y que se cumplen los criterios de aceptación definidos",
+      "D": "Detectar problemas de calidad sin ejecutar el código, ayudando a escribir código limpio y eficiente"
+    },
+    "correct": "B"
+  },
+  {
+    "id": 43,
+    "question": "¿Quiénes son responsables de asegurar que las pruebas de verificación técnica se realicen y superen antes del pase a producción?",
+    "options": {
+      "A": "Certificar que todos los requerimientos han sido probados y que se cumplen los criterios de aceptación definidos",
+      "B": "Detectar problemas de calidad sin ejecutar el código, ayudando a escribir código limpio y eficiente",
+      "C": "El equipo de desarrollo, el Release Manager y el App Owner",
+      "D": "Verificar el funcionamiento de un componente individual en aislamiento mediante test doubles"
+    },
+    "correct": "C"
+  },
+  {
+    "id": 44,
+    "question": "¿Cuál es el papel del Product Owner en relación con los requerimientos del usuario en el proceso de testing?",
+    "options": {
+      "A": "Detectar problemas de calidad sin ejecutar el código, ayudando a escribir código limpio y eficiente",
+      "B": "Verificar el funcionamiento de un componente individual en aislamiento mediante test doubles",
+      "C": "Ejecución completa y cobertura de al menos 80%",
+      "D": "Certificar que todos los requerimientos han sido probados y que se cumplen los criterios de aceptación definidos"
+    },
+    "correct": "D"
+  },
+  {
+    "id": 45,
+    "question": "¿Qué busca el análisis estático de código?",
+    "options": {
+      "A": "Detectar problemas de calidad sin ejecutar el código, ayudando a escribir código limpio y eficiente",
+      "B": "Verificar el funcionamiento de un componente individual en aislamiento mediante test doubles",
+      "C": "Ejecución completa y cobertura de al menos 80%",
+      "D": "Son responsables de su ejecución"
+    },
+    "correct": "A"
+  }
+]
