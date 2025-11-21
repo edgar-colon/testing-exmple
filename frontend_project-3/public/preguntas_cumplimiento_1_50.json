@@ -1,0 +1,552 @@
+[
+  {
+    "id": 1,
+    "question": "¿Por qué es importante para los equipos de desarrollo de BBVA México conocer las regulaciones que afectan el diseño, desarrollo, pruebas y despliegue de sistemas?",
+    "options": {
+      "A": "Porque el desconocimiento de las normas puede ocasionar errores de diseño, mala calidad, vulnerabilidades, retrasos por retrabajo y sanciones regulatorias",
+      "B": "La Comisión Nacional Bancaria y de Valores (CNBV)",
+      "C": "Garantizar el buen funcionamiento de los sistemas de pago y emitir regulaciones de ciberseguridad e infraestructura tecnológica",
+      "D": "La Ley Federal de Protección de Datos Personales en Posesión de los Particulares (LFPDPPP)"
+    },
+    "correct": "A"
+  },
+  {
+    "id": 2,
+    "question": "¿Qué organismo regulador mexicano supervisa y regula a las entidades financieras y emite la Circular Única de Bancos (CUB)?",
+    "options": {
+      "A": "Garantizar el buen funcionamiento de los sistemas de pago y emitir regulaciones de ciberseguridad e infraestructura tecnológica",
+      "B": "La Comisión Nacional Bancaria y de Valores (CNBV)",
+      "C": "La Ley Federal de Protección de Datos Personales en Posesión de los Particulares (LFPDPPP)",
+      "D": "Es la \"constitución\" de Ingeniería que establece la gobernanza, define roles y legitima todas las demás normas"
+    },
+    "correct": "B"
+  },
+  {
+    "id": 3,
+    "question": "¿Cuál es la función del Banco de México (Banxico) en el sistema financiero?",
+    "options": {
+      "A": "La Ley Federal de Protección de Datos Personales en Posesión de los Particulares (LFPDPPP)",
+      "B": "Es la \"constitución\" de Ingeniería que establece la gobernanza, define roles y legitima todas las demás normas",
+      "C": "Garantizar el buen funcionamiento de los sistemas de pago y emitir regulaciones de ciberseguridad e infraestructura tecnológica",
+      "D": "La norma define la estructura organizativa y los roles asignando la propiedad y mantenimiento de cada normativa"
+    },
+    "correct": "C"
+  },
+  {
+    "id": 4,
+    "question": "¿Qué ley hace cumplir el INAI en materia de datos personales?",
+    "options": {
+      "A": "Es la \"constitución\" de Ingeniería que establece la gobernanza, define roles y legitima todas las demás normas",
+      "B": "La norma define la estructura organizativa y los roles asignando la propiedad y mantenimiento de cada normativa",
+      "C": "Proporcionar un marco de autoevaluación y aseguramiento para verificar que los controles definidos se aplican eficazmente en el SDLC",
+      "D": "La Ley Federal de Protección de Datos Personales en Posesión de los Particulares (LFPDPPP)"
+    },
+    "correct": "D"
+  },
+  {
+    "id": 5,
+    "question": "¿Qué representa la Norma del Modelo de Gobierno de Engineering?",
+    "options": {
+      "A": "Es la \"constitución\" de Ingeniería que establece la gobernanza, define roles y legitima todas las demás normas",
+      "B": "La norma define la estructura organizativa y los roles asignando la propiedad y mantenimiento de cada normativa",
+      "C": "Proporcionar un marco de autoevaluación y aseguramiento para verificar que los controles definidos se aplican eficazmente en el SDLC",
+      "D": "Identificar los controles clave para cada fase del ciclo de vida del desarrollo de software"
+    },
+    "correct": "A"
+  },
+  {
+    "id": 6,
+    "question": "¿Qué principio de gobernanza aclara quién es responsable de cada norma y define la estructura de Engineering?",
+    "options": {
+      "A": "Proporcionar un marco de autoevaluación y aseguramiento para verificar que los controles definidos se aplican eficazmente en el SDLC",
+      "B": "La norma define la estructura organizativa y los roles asignando la propiedad y mantenimiento de cada normativa",
+      "C": "Identificar los controles clave para cada fase del ciclo de vida del desarrollo de software",
+      "D": "Documentar la deficiencia, asignar un responsable y establecer un plan de acción con fechas de corrección"
+    },
+    "correct": "B"
+  },
+  {
+    "id": 7,
+    "question": "¿Cuál es el propósito de la Norma de Gestión de Riesgos TIC?",
+    "options": {
+      "A": "Identificar los controles clave para cada fase del ciclo de vida del desarrollo de software",
+      "B": "Documentar la deficiencia, asignar un responsable y establecer un plan de acción con fechas de corrección",
+      "C": "Proporcionar un marco de autoevaluación y aseguramiento para verificar que los controles definidos se aplican eficazmente en el SDLC",
+      "D": "Porque asegura un aseguramiento continuo e identifica proactivamente debilidades para fortalecer la resiliencia"
+    },
+    "correct": "C"
+  },
+  {
+    "id": 8,
+    "question": "¿Cuál es el primer paso del control interno según la Norma de Gestión de Riesgos TIC?",
+    "options": {
+      "A": "Documentar la deficiencia, asignar un responsable y establecer un plan de acción con fechas de corrección",
+      "B": "Porque asegura un aseguramiento continuo e identifica proactivamente debilidades para fortalecer la resiliencia",
+      "C": "Garantizar que la contratación de proveedores tecnológicos se base en un análisis de riesgos completo y que la relación sea supervisada",
+      "D": "Identificar los controles clave para cada fase del ciclo de vida del desarrollo de software"
+    },
+    "correct": "D"
+  },
+  {
+    "id": 9,
+    "question": "¿Qué se debe hacer cuando una prueba revela que un control no se aplica correctamente?",
+    "options": {
+      "A": "Documentar la deficiencia, asignar un responsable y establecer un plan de acción con fechas de corrección",
+      "B": "Porque asegura un aseguramiento continuo e identifica proactivamente debilidades para fortalecer la resiliencia",
+      "C": "Garantizar que la contratación de proveedores tecnológicos se base en un análisis de riesgos completo y que la relación sea supervisada",
+      "D": "Según su criticidad y el tipo de datos a los que acceden, lo que determina el nivel de controles"
+    },
+    "correct": "A"
+  },
+  {
+    "id": 10,
+    "question": "¿Por qué la Norma de Gestión de Riesgos TIC es relevante para la resiliencia?",
+    "options": {
+      "A": "Garantizar que la contratación de proveedores tecnológicos se base en un análisis de riesgos completo y que la relación sea supervisada",
+      "B": "Porque asegura un aseguramiento continuo e identifica proactivamente debilidades para fortalecer la resiliencia",
+      "C": "Según su criticidad y el tipo de datos a los que acceden, lo que determina el nivel de controles",
+      "D": "En que todos los proveedores deben pasar una evaluación de capacidades técnicas, financieras y de seguridad antes de contratarlos"
+    },
+    "correct": "B"
+  },
+  {
+    "id": 11,
+    "question": "¿Cuál es el objetivo de la Norma de Gestión del Riesgo TIC de Terceros?",
+    "options": {
+      "A": "Según su criticidad y el tipo de datos a los que acceden, lo que determina el nivel de controles",
+      "B": "En que todos los proveedores deben pasar una evaluación de capacidades técnicas, financieras y de seguridad antes de contratarlos",
+      "C": "Garantizar que la contratación de proveedores tecnológicos se base en un análisis de riesgos completo y que la relación sea supervisada",
+      "D": "Porque la resiliencia depende también de la seguridad y estabilidad de los socios externos; monitorearlos reduce la superficie de ataque"
+    },
+    "correct": "C"
+  },
+  {
+    "id": 12,
+    "question": "¿Cómo se clasifican los servicios en la gestión de riesgo de terceros?",
+    "options": {
+      "A": "En que todos los proveedores deben pasar una evaluación de capacidades técnicas, financieras y de seguridad antes de contratarlos",
+      "B": "Porque la resiliencia depende también de la seguridad y estabilidad de los socios externos; monitorearlos reduce la superficie de ataque",
+      "C": "Un programa de supervisión continua del desempeño y la postura de seguridad de los proveedores en función de su riesgo",
+      "D": "Según su criticidad y el tipo de datos a los que acceden, lo que determina el nivel de controles"
+    },
+    "correct": "D"
+  },
+  {
+    "id": 13,
+    "question": "¿En qué consiste la debida diligencia (homologación) de proveedores?",
+    "options": {
+      "A": "En que todos los proveedores deben pasar una evaluación de capacidades técnicas, financieras y de seguridad antes de contratarlos",
+      "B": "Porque la resiliencia depende también de la seguridad y estabilidad de los socios externos; monitorearlos reduce la superficie de ataque",
+      "C": "Un programa de supervisión continua del desempeño y la postura de seguridad de los proveedores en función de su riesgo",
+      "D": "Establecer los principios y directrices para proteger la información en todas sus formas y hacer de la seguridad una responsabilidad de todos"
+    },
+    "correct": "A"
+  },
+  {
+    "id": 14,
+    "question": "¿Por qué es importante gestionar el riesgo de terceros para la resiliencia?",
+    "options": {
+      "A": "Un programa de supervisión continua del desempeño y la postura de seguridad de los proveedores en función de su riesgo",
+      "B": "Porque la resiliencia depende también de la seguridad y estabilidad de los socios externos; monitorearlos reduce la superficie de ataque",
+      "C": "Establecer los principios y directrices para proteger la información en todas sus formas y hacer de la seguridad una responsabilidad de todos",
+      "D": "Que los controles de seguridad deben ser proporcionales al valor del activo y al nivel de riesgo"
+    },
+    "correct": "B"
+  },
+  {
+    "id": 15,
+    "question": "¿Qué exige la Norma sobre el Ciclo de Vida de Servicios Prestados por Terceros?",
+    "options": {
+      "A": "Establecer los principios y directrices para proteger la información en todas sus formas y hacer de la seguridad una responsabilidad de todos",
+      "B": "Que los controles de seguridad deben ser proporcionales al valor del activo y al nivel de riesgo",
+      "C": "Un programa de supervisión continua del desempeño y la postura de seguridad de los proveedores en función de su riesgo",
+      "D": "Creando una cultura de seguridad y un marco de gobernanza que garantiza una protección coherente de la información"
+    },
+    "correct": "C"
+  },
+  {
+    "id": 16,
+    "question": "¿Cuál es el objetivo de la Norma de Seguridad de la Información?",
+    "options": {
+      "A": "Que los controles de seguridad deben ser proporcionales al valor del activo y al nivel de riesgo",
+      "B": "Creando una cultura de seguridad y un marco de gobernanza que garantiza una protección coherente de la información",
+      "C": "Guiar el manejo seguro de la información durante todo su ciclo de vida para protegerla del acceso, divulgación o manipulación no autorizados",
+      "D": "Establecer los principios y directrices para proteger la información en todas sus formas y hacer de la seguridad una responsabilidad de todos"
+    },
+    "correct": "D"
+  },
+  {
+    "id": 17,
+    "question": "¿Qué implica la \"protección basada en el riesgo\" en la Norma de Seguridad de la Información?",
+    "options": {
+      "A": "Que los controles de seguridad deben ser proporcionales al valor del activo y al nivel de riesgo",
+      "B": "Creando una cultura de seguridad y un marco de gobernanza que garantiza una protección coherente de la información",
+      "C": "Guiar el manejo seguro de la información durante todo su ciclo de vida para protegerla del acceso, divulgación o manipulación no autorizados",
+      "D": "Porque la clasificación (pública, interna, confidencial o secreta) determina el nivel de protección necesario"
+    },
+    "correct": "A"
+  },
+  {
+    "id": 18,
+    "question": "¿Cómo contribuye la Norma de Seguridad de la Información a la resiliencia?",
+    "options": {
+      "A": "Guiar el manejo seguro de la información durante todo su ciclo de vida para protegerla del acceso, divulgación o manipulación no autorizados",
+      "B": "Creando una cultura de seguridad y un marco de gobernanza que garantiza una protección coherente de la información",
+      "C": "Porque la clasificación (pública, interna, confidencial o secreta) determina el nivel de protección necesario",
+      "D": "Los datos en tránsito, los datos en reposo y los datos en uso"
+    },
+    "correct": "B"
+  },
+  {
+    "id": 19,
+    "question": "¿Cuál es el objetivo de la Norma de Tratamiento de la Información (confidencialidad)?",
+    "options": {
+      "A": "Porque la clasificación (pública, interna, confidencial o secreta) determina el nivel de protección necesario",
+      "B": "Los datos en tránsito, los datos en reposo y los datos en uso",
+      "C": "Guiar el manejo seguro de la información durante todo su ciclo de vida para protegerla del acceso, divulgación o manipulación no autorizados",
+      "D": "Permiten usar datos sensibles para pruebas o análisis sin exponer la información real"
+    },
+    "correct": "C"
+  },
+  {
+    "id": 20,
+    "question": "¿Por qué es importante clasificar la información según la Norma de Confidencialidad?",
+    "options": {
+      "A": "Los datos en tránsito, los datos en reposo y los datos en uso",
+      "B": "Permiten usar datos sensibles para pruebas o análisis sin exponer la información real",
+      "C": "La identificación estricta, la autorización de mínimo privilegio y la gestión del ciclo de vida de identidades y permisos",
+      "D": "Porque la clasificación (pública, interna, confidencial o secreta) determina el nivel de protección necesario"
+    },
+    "correct": "D"
+  },
+  {
+    "id": 21,
+    "question": "¿Cuáles son los tres estados de la información que deben protegerse según la Norma de Confidencialidad?",
+    "options": {
+      "A": "Los datos en tránsito, los datos en reposo y los datos en uso",
+      "B": "Permiten usar datos sensibles para pruebas o análisis sin exponer la información real",
+      "C": "La identificación estricta, la autorización de mínimo privilegio y la gestión del ciclo de vida de identidades y permisos",
+      "D": "En que usuarios y sistemas solo reciben los permisos necesarios para su función, negando cualquier acceso por defecto"
+    },
+    "correct": "A"
+  },
+  {
+    "id": 22,
+    "question": "¿Cómo ayudan la tokenización y la pseudonimización a la confidencialidad y la resiliencia?",
+    "options": {
+      "A": "La identificación estricta, la autorización de mínimo privilegio y la gestión del ciclo de vida de identidades y permisos",
+      "B": "Permiten usar datos sensibles para pruebas o análisis sin exponer la información real",
+      "C": "En que usuarios y sistemas solo reciben los permisos necesarios para su función, negando cualquier acceso por defecto",
+      "D": "Al dividir operaciones críticas entre varias personas, impidiendo que una sola persona realice todos los pasos"
+    },
+    "correct": "B"
+  },
+  {
+    "id": 23,
+    "question": "¿Qué enfatiza la Norma de Gestión de Identidades y Control de Acceso?",
+    "options": {
+      "A": "En que usuarios y sistemas solo reciben los permisos necesarios para su función, negando cualquier acceso por defecto",
+      "B": "Al dividir operaciones críticas entre varias personas, impidiendo que una sola persona realice todos los pasos",
+      "C": "La identificación estricta, la autorización de mínimo privilegio y la gestión del ciclo de vida de identidades y permisos",
+      "D": "Porque fortalece la verificación de identidad y reduce el riesgo de comprometer cuentas"
+    },
+    "correct": "C"
+  },
+  {
+    "id": 24,
+    "question": "¿En qué consiste el principio de mínimo privilegio?",
+    "options": {
+      "A": "Al dividir operaciones críticas entre varias personas, impidiendo que una sola persona realice todos los pasos",
+      "B": "Porque fortalece la verificación de identidad y reduce el riesgo de comprometer cuentas",
+      "C": "Gestionar el riesgo de seguridad asociado al personal mediante concienciación, formación y controles durante todo su ciclo de vida",
+      "D": "En que usuarios y sistemas solo reciben los permisos necesarios para su función, negando cualquier acceso por defecto"
+    },
+    "correct": "D"
+  },
+  {
+    "id": 25,
+    "question": "¿Cómo ayuda la segregación de funciones a prevenir fraudes?",
+    "options": {
+      "A": "Al dividir operaciones críticas entre varias personas, impidiendo que una sola persona realice todos los pasos",
+      "B": "Porque fortalece la verificación de identidad y reduce el riesgo de comprometer cuentas",
+      "C": "Gestionar el riesgo de seguridad asociado al personal mediante concienciación, formación y controles durante todo su ciclo de vida",
+      "D": "Porque mantiene a los empleados al día sobre amenazas y políticas, ayudándoles a escribir código seguro"
+    },
+    "correct": "A"
+  },
+  {
+    "id": 26,
+    "question": "¿Por qué es importante la autenticación robusta con MFA según la normativa de accesos?",
+    "options": {
+      "A": "Gestionar el riesgo de seguridad asociado al personal mediante concienciación, formación y controles durante todo su ciclo de vida",
+      "B": "Porque fortalece la verificación de identidad y reduce el riesgo de comprometer cuentas",
+      "C": "Porque mantiene a los empleados al día sobre amenazas y políticas, ayudándoles a escribir código seguro",
+      "D": "Los permisos deben concederse al ingreso, modificarse al cambiar de rol y revocarse al salir para mantener la seguridad"
+    },
+    "correct": "B"
+  },
+  {
+    "id": 27,
+    "question": "¿Cuál es el objetivo de la Norma de Seguridad relativa a Recursos Humanos?",
+    "options": {
+      "A": "Porque mantiene a los empleados al día sobre amenazas y políticas, ayudándoles a escribir código seguro",
+      "B": "Los permisos deben concederse al ingreso, modificarse al cambiar de rol y revocarse al salir para mantener la seguridad",
+      "C": "Gestionar el riesgo de seguridad asociado al personal mediante concienciación, formación y controles durante todo su ciclo de vida",
+      "D": "Mitiga el riesgo interno y defiende contra la ingeniería social mediante formación y controles"
+    },
+    "correct": "C"
+  },
+  {
+    "id": 28,
+    "question": "¿Por qué es obligatoria la formación continua en seguridad para los empleados?",
+    "options": {
+      "A": "Los permisos deben concederse al ingreso, modificarse al cambiar de rol y revocarse al salir para mantener la seguridad",
+      "B": "Mitiga el riesgo interno y defiende contra la ingeniería social mediante formación y controles",
+      "C": "Un plan para responder a incidentes rápidamente en fases de preparación, detección, análisis, contención, erradicación, recuperación y lecciones aprendidas",
+      "D": "Porque mantiene a los empleados al día sobre amenazas y políticas, ayudándoles a escribir código seguro"
+    },
+    "correct": "D"
+  },
+  {
+    "id": 29,
+    "question": "¿Qué importancia tiene la gestión de accesos durante el ciclo de vida del empleado?",
+    "options": {
+      "A": "Los permisos deben concederse al ingreso, modificarse al cambiar de rol y revocarse al salir para mantener la seguridad",
+      "B": "Mitiga el riesgo interno y defiende contra la ingeniería social mediante formación y controles",
+      "C": "Un plan para responder a incidentes rápidamente en fases de preparación, detección, análisis, contención, erradicación, recuperación y lecciones aprendidas",
+      "D": "Porque el reporte temprano activa una respuesta coordinada y evita que un problema menor se convierta en una crisis"
+    },
+    "correct": "A"
+  },
+  {
+    "id": 30,
+    "question": "¿Cómo contribuye la normativa de RRHH a la resiliencia?",
+    "options": {
+      "A": "Un plan para responder a incidentes rápidamente en fases de preparación, detección, análisis, contención, erradicación, recuperación y lecciones aprendidas",
+      "B": "Mitiga el riesgo interno y defiende contra la ingeniería social mediante formación y controles",
+      "C": "Porque el reporte temprano activa una respuesta coordinada y evita que un problema menor se convierta en una crisis",
+      "D": "Define roles y responsabilidades entre equipos técnicos, de negocio, legales y de comunicación bajo el liderazgo del CSIRT"
+    },
+    "correct": "B"
+  },
+  {
+    "id": 31,
+    "question": "¿Qué define la Norma de Gestión de Incidentes de Seguridad?",
+    "options": {
+      "A": "Porque el reporte temprano activa una respuesta coordinada y evita que un problema menor se convierta en una crisis",
+      "B": "Define roles y responsabilidades entre equipos técnicos, de negocio, legales y de comunicación bajo el liderazgo del CSIRT",
+      "C": "Un plan para responder a incidentes rápidamente en fases de preparación, detección, análisis, contención, erradicación, recuperación y lecciones aprendidas",
+      "D": "Una respuesta rápida y estructurada minimiza daños, asegura recuperación y fomenta el aprendizaje continuo"
+    },
+    "correct": "C"
+  },
+  {
+    "id": 32,
+    "question": "¿Por qué se debe reportar cualquier anomalía inmediatamente según la Norma de Incidentes?",
+    "options": {
+      "A": "Define roles y responsabilidades entre equipos técnicos, de negocio, legales y de comunicación bajo el liderazgo del CSIRT",
+      "B": "Una respuesta rápida y estructurada minimiza daños, asegura recuperación y fomenta el aprendizaje continuo",
+      "C": "Proporcionar un método estándar para determinar la criticidad de los activos basándose en confidencialidad, integridad, disponibilidad y autenticidad",
+      "D": "Porque el reporte temprano activa una respuesta coordinada y evita que un problema menor se convierta en una crisis"
+    },
+    "correct": "D"
+  },
+  {
+    "id": 33,
+    "question": "¿Cuál es el papel de la respuesta coordinada en un incidente?",
+    "options": {
+      "A": "Define roles y responsabilidades entre equipos técnicos, de negocio, legales y de comunicación bajo el liderazgo del CSIRT",
+      "B": "Una respuesta rápida y estructurada minimiza daños, asegura recuperación y fomenta el aprendizaje continuo",
+      "C": "Proporcionar un método estándar para determinar la criticidad de los activos basándose en confidencialidad, integridad, disponibilidad y autenticidad",
+      "D": "Les obliga a evaluar los impactos en confidencialidad, integridad y disponibilidad al registrar aplicaciones para determinar los niveles de protección"
+    },
+    "correct": "A"
+  },
+  {
+    "id": 34,
+    "question": "¿Cómo reduce el impacto la gestión eficaz de incidentes y apoya la resiliencia?",
+    "options": {
+      "A": "Proporcionar un método estándar para determinar la criticidad de los activos basándose en confidencialidad, integridad, disponibilidad y autenticidad",
+      "B": "Una respuesta rápida y estructurada minimiza daños, asegura recuperación y fomenta el aprendizaje continuo",
+      "C": "Les obliga a evaluar los impactos en confidencialidad, integridad y disponibilidad al registrar aplicaciones para determinar los niveles de protección",
+      "D": "El rigor de los controles de seguridad y continuidad que se aplicarán a un activo"
+    },
+    "correct": "B"
+  },
+  {
+    "id": 35,
+    "question": "¿Cuál es el objetivo de la Norma de clasificación de activos e información CIDA?",
+    "options": {
+      "A": "Les obliga a evaluar los impactos en confidencialidad, integridad y disponibilidad al registrar aplicaciones para determinar los niveles de protección",
+      "B": "El rigor de los controles de seguridad y continuidad que se aplicarán a un activo",
+      "C": "Proporcionar un método estándar para determinar la criticidad de los activos basándose en confidencialidad, integridad, disponibilidad y autenticidad",
+      "D": "Porque permite asignar recursos según el riesgo, protegiendo más los activos críticos"
+    },
+    "correct": "C"
+  },
+  {
+    "id": 36,
+    "question": "¿En qué ayuda la evaluación CIDA a los desarrolladores?",
+    "options": {
+      "A": "El rigor de los controles de seguridad y continuidad que se aplicarán a un activo",
+      "B": "Porque permite asignar recursos según el riesgo, protegiendo más los activos críticos",
+      "C": "Proteger el perímetro y controlar el tráfico entre redes mediante segmentación y reglas de firewall",
+      "D": "Les obliga a evaluar los impactos en confidencialidad, integridad y disponibilidad al registrar aplicaciones para determinar los niveles de protección"
+    },
+    "correct": "D"
+  },
+  {
+    "id": 37,
+    "question": "¿Qué determinan los niveles de criticidad alto, medio y bajo en la clasificación CIDA?",
+    "options": {
+      "A": "El rigor de los controles de seguridad y continuidad que se aplicarán a un activo",
+      "B": "Porque permite asignar recursos según el riesgo, protegiendo más los activos críticos",
+      "C": "Proteger el perímetro y controlar el tráfico entre redes mediante segmentación y reglas de firewall",
+      "D": "Al dividir la infraestructura en zonas, restringe la propagación lateral de ataques y contiene incidentes"
+    },
+    "correct": "A"
+  },
+  {
+    "id": 38,
+    "question": "¿Por qué es crucial una clasificación correcta para la resiliencia?",
+    "options": {
+      "A": "Proteger el perímetro y controlar el tráfico entre redes mediante segmentación y reglas de firewall",
+      "B": "Porque permite asignar recursos según el riesgo, protegiendo más los activos críticos",
+      "C": "Al dividir la infraestructura en zonas, restringe la propagación lateral de ataques y contiene incidentes",
+      "D": "Porque el acceso está denegado por defecto y se deben solicitar los puertos y direcciones necesarios"
+    },
+    "correct": "B"
+  },
+  {
+    "id": 39,
+    "question": "¿Cuál es el objetivo de la Norma de Seguridad en Redes?",
+    "options": {
+      "A": "Al dividir la infraestructura en zonas, restringe la propagación lateral de ataques y contiene incidentes",
+      "B": "Porque el acceso está denegado por defecto y se deben solicitar los puertos y direcciones necesarios",
+      "C": "Proteger el perímetro y controlar el tráfico entre redes mediante segmentación y reglas de firewall",
+      "D": "Asegurar el uso adecuado de algoritmos criptográficos aprobados y la gestión correcta de claves para proteger la confidencialidad e integridad de los datos"
+    },
+    "correct": "C"
+  },
+  {
+    "id": 40,
+    "question": "¿Cómo ayuda la segmentación de red a la resiliencia?",
+    "options": {
+      "A": "Porque el acceso está denegado por defecto y se deben solicitar los puertos y direcciones necesarios",
+      "B": "Asegurar el uso adecuado de algoritmos criptográficos aprobados y la gestión correcta de claves para proteger la confidencialidad e integridad de los datos",
+      "C": "Porque las implementaciones personalizadas son una fuente común de vulnerabilidades; deben usarse bibliotecas aprobadas",
+      "D": "Al dividir la infraestructura en zonas, restringe la propagación lateral de ataques y contiene incidentes"
+    },
+    "correct": "D"
+  },
+  {
+    "id": 41,
+    "question": "¿Por qué las reglas de firewall deben definirse explícitamente para nuevas APIs?",
+    "options": {
+      "A": "Porque el acceso está denegado por defecto y se deben solicitar los puertos y direcciones necesarios",
+      "B": "Asegurar el uso adecuado de algoritmos criptográficos aprobados y la gestión correcta de claves para proteger la confidencialidad e integridad de los datos",
+      "C": "Porque las implementaciones personalizadas son una fuente común de vulnerabilidades; deben usarse bibliotecas aprobadas",
+      "D": "Que las claves deben generarse, almacenarse, distribuirse y rotarse de forma segura e integrarse con el sistema central del banco"
+    },
+    "correct": "A"
+  },
+  {
+    "id": 42,
+    "question": "¿Cuál es el principal objetivo de la Norma de Criptografía?",
+    "options": {
+      "A": "Porque las implementaciones personalizadas son una fuente común de vulnerabilidades; deben usarse bibliotecas aprobadas",
+      "B": "Asegurar el uso adecuado de algoritmos criptográficos aprobados y la gestión correcta de claves para proteger la confidencialidad e integridad de los datos",
+      "C": "Que las claves deben generarse, almacenarse, distribuirse y rotarse de forma segura e integrarse con el sistema central del banco",
+      "D": "Protegiendo los datos críticos y asegurando la integridad de las comunicaciones para evitar divulgaciones y manipulaciones"
+    },
+    "correct": "B"
+  },
+  {
+    "id": 43,
+    "question": "¿Por qué está prohibido implementar algoritmos criptográficos personalizados según la normativa?",
+    "options": {
+      "A": "Que las claves deben generarse, almacenarse, distribuirse y rotarse de forma segura e integrarse con el sistema central del banco",
+      "B": "Protegiendo los datos críticos y asegurando la integridad de las comunicaciones para evitar divulgaciones y manipulaciones",
+      "C": "Porque las implementaciones personalizadas son una fuente común de vulnerabilidades; deben usarse bibliotecas aprobadas",
+      "D": "Establecer configuraciones de seguridad robustas eliminando software y servicios innecesarios para reducir la superficie de ataque"
+    },
+    "correct": "C"
+  },
+  {
+    "id": 44,
+    "question": "¿Qué establece la normativa sobre la gestión de claves criptográficas?",
+    "options": {
+      "A": "Protegiendo los datos críticos y asegurando la integridad de las comunicaciones para evitar divulgaciones y manipulaciones",
+      "B": "Establecer configuraciones de seguridad robustas eliminando software y servicios innecesarios para reducir la superficie de ataque",
+      "C": "Porque los servidores de producción son minimalistas y no se puede asumir la presencia de librerías auxiliares; se deben declarar explícitamente",
+      "D": "Que las claves deben generarse, almacenarse, distribuirse y rotarse de forma segura e integrarse con el sistema central del banco"
+    },
+    "correct": "D"
+  },
+  {
+    "id": 45,
+    "question": "¿Cómo contribuye la criptografía a la resiliencia?",
+    "options": {
+      "A": "Protegiendo los datos críticos y asegurando la integridad de las comunicaciones para evitar divulgaciones y manipulaciones",
+      "B": "Establecer configuraciones de seguridad robustas eliminando software y servicios innecesarios para reducir la superficie de ataque",
+      "C": "Porque los servidores de producción son minimalistas y no se puede asumir la presencia de librerías auxiliares; se deben declarar explícitamente",
+      "D": "Una imagen maestra estandarizada con configuraciones endurecidas para desplegar servidores y entornos"
+    },
+    "correct": "A"
+  },
+  {
+    "id": 46,
+    "question": "¿Cuál es el objetivo de la Norma de Hardening?",
+    "options": {
+      "A": "Porque los servidores de producción son minimalistas y no se puede asumir la presencia de librerías auxiliares; se deben declarar explícitamente",
+      "B": "Establecer configuraciones de seguridad robustas eliminando software y servicios innecesarios para reducir la superficie de ataque",
+      "C": "Una imagen maestra estandarizada con configuraciones endurecidas para desplegar servidores y entornos",
+      "D": "Reduce drásticamente la superficie de ataque y proporciona configuraciones de seguridad coherentes y automatizadas"
+    },
+    "correct": "B"
+  },
+  {
+    "id": 47,
+    "question": "¿Por qué deben declararse todas las dependencias al aplicar hardening?",
+    "options": {
+      "A": "Una imagen maestra estandarizada con configuraciones endurecidas para desplegar servidores y entornos",
+      "B": "Reduce drásticamente la superficie de ataque y proporciona configuraciones de seguridad coherentes y automatizadas",
+      "C": "Porque los servidores de producción son minimalistas y no se puede asumir la presencia de librerías auxiliares; se deben declarar explícitamente",
+      "D": "Definir los eventos de seguridad que se deben registrar y cómo se recolectan y analizan centralmente para detectar actividad maliciosa"
+    },
+    "correct": "C"
+  },
+  {
+    "id": 48,
+    "question": "¿Qué es una \"imagen dorada\" corporativa en el contexto de hardening?",
+    "options": {
+      "A": "Reduce drásticamente la superficie de ataque y proporciona configuraciones de seguridad coherentes y automatizadas",
+      "B": "Definir los eventos de seguridad que se deben registrar y cómo se recolectan y analizan centralmente para detectar actividad maliciosa",
+      "C": "Porque los logs deben contener quién, qué, cuándo y cómo sin incluir datos sensibles para permitir el análisis de seguridad",
+      "D": "Una imagen maestra estandarizada con configuraciones endurecidas para desplegar servidores y entornos"
+    },
+    "correct": "D"
+  },
+  {
+    "id": 49,
+    "question": "¿Cómo apoya el hardening a la resiliencia?",
+    "options": {
+      "A": "Reduce drásticamente la superficie de ataque y proporciona configuraciones de seguridad coherentes y automatizadas",
+      "B": "Definir los eventos de seguridad que se deben registrar y cómo se recolectan y analizan centralmente para detectar actividad maliciosa",
+      "C": "Porque los logs deben contener quién, qué, cuándo y cómo sin incluir datos sensibles para permitir el análisis de seguridad",
+      "D": "Que los logs de múltiples fuentes se envíen a un SIEM central donde se correlacionan en tiempo real para detectar patrones de ataque"
+    },
+    "correct": "A"
+  },
+  {
+    "id": 50,
+    "question": "¿Cuál es el objetivo de la Norma de Monitorización de Seguridad?",
+    "options": {
+      "A": "Porque los logs deben contener quién, qué, cuándo y cómo sin incluir datos sensibles para permitir el análisis de seguridad",
+      "B": "Definir los eventos de seguridad que se deben registrar y cómo se recolectan y analizan centralmente para detectar actividad maliciosa",
+      "C": "Que los logs de múltiples fuentes se envíen a un SIEM central donde se correlacionan en tiempo real para detectar patrones de ataque",
+      "D": "Porque permite detectar incidentes de forma temprana y proporciona evidencia forense para el análisis y la recuperación"
+    },
+    "correct": "B"
+  }
+]

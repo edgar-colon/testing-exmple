@@ -1,0 +1,552 @@
+[
+  {
+    "id": 51,
+    "question": "¿Por qué es importante que los desarrolladores generen logs de alta calidad?",
+    "options": {
+      "A": "Que los logs de múltiples fuentes se envíen a un SIEM central donde se correlacionan en tiempo real para detectar patrones de ataque",
+      "B": "Porque permite detectar incidentes de forma temprana y proporciona evidencia forense para el análisis y la recuperación",
+      "C": "Porque los logs deben contener quién, qué, cuándo y cómo sin incluir datos sensibles para permitir el análisis de seguridad",
+      "D": "Identificar, evaluar y corregir proactivamente las vulnerabilidades en software e infraestructura antes de que sean explotadas"
+    },
+    "correct": "C"
+  },
+  {
+    "id": 52,
+    "question": "¿Qué requiere la normativa de monitorización respecto al SIEM?",
+    "options": {
+      "A": "Porque permite detectar incidentes de forma temprana y proporciona evidencia forense para el análisis y la recuperación",
+      "B": "Identificar, evaluar y corregir proactivamente las vulnerabilidades en software e infraestructura antes de que sean explotadas",
+      "C": "Que los plazos de corrección dependen de la criticidad de la vulnerabilidad; las críticas deben arreglarse de inmediato",
+      "D": "Que los logs de múltiples fuentes se envíen a un SIEM central donde se correlacionan en tiempo real para detectar patrones de ataque"
+    },
+    "correct": "D"
+  },
+  {
+    "id": 53,
+    "question": "¿Por qué la monitorización es crucial para la resiliencia?",
+    "options": {
+      "A": "Porque permite detectar incidentes de forma temprana y proporciona evidencia forense para el análisis y la recuperación",
+      "B": "Identificar, evaluar y corregir proactivamente las vulnerabilidades en software e infraestructura antes de que sean explotadas",
+      "C": "Que los plazos de corrección dependen de la criticidad de la vulnerabilidad; las críticas deben arreglarse de inmediato",
+      "D": "Para reducir la superficie de ataque y demostrar madurez a los reguladores gestionando sistemáticamente las debilidades"
+    },
+    "correct": "A"
+  },
+  {
+    "id": 54,
+    "question": "¿Cuál es el objetivo de la Norma de Gestión de Vulnerabilidades?",
+    "options": {
+      "A": "Que los plazos de corrección dependen de la criticidad de la vulnerabilidad; las críticas deben arreglarse de inmediato",
+      "B": "Identificar, evaluar y corregir proactivamente las vulnerabilidades en software e infraestructura antes de que sean explotadas",
+      "C": "Para reducir la superficie de ataque y demostrar madurez a los reguladores gestionando sistemáticamente las debilidades",
+      "D": "Asegurar que el banco pueda continuar sus procesos críticos durante desastres que inutilicen instalaciones o sistemas principales"
+    },
+    "correct": "B"
+  },
+  {
+    "id": 55,
+    "question": "¿Qué establecen los SLAs de remediación en la gestión de vulnerabilidades?",
+    "options": {
+      "A": "Para reducir la superficie de ataque y demostrar madurez a los reguladores gestionando sistemáticamente las debilidades",
+      "B": "Asegurar que el banco pueda continuar sus procesos críticos durante desastres que inutilicen instalaciones o sistemas principales",
+      "C": "Que los plazos de corrección dependen de la criticidad de la vulnerabilidad; las críticas deben arreglarse de inmediato",
+      "D": "Es el proceso para identificar procesos críticos y recursos, definiendo el RTO y el RPO"
+    },
+    "correct": "C"
+  },
+  {
+    "id": 56,
+    "question": "¿Por qué se requiere un escaneo continuo de vulnerabilidades?",
+    "options": {
+      "A": "Asegurar que el banco pueda continuar sus procesos críticos durante desastres que inutilicen instalaciones o sistemas principales",
+      "B": "Es el proceso para identificar procesos críticos y recursos, definiendo el RTO y el RPO",
+      "C": "Porque los planes deben probarse para verificar que funcionan y que los equipos están preparados",
+      "D": "Para reducir la superficie de ataque y demostrar madurez a los reguladores gestionando sistemáticamente las debilidades"
+    },
+    "correct": "D"
+  },
+  {
+    "id": 57,
+    "question": "¿Cuál es el objetivo de la Norma de Continuidad de Negocio?",
+    "options": {
+      "A": "Asegurar que el banco pueda continuar sus procesos críticos durante desastres que inutilicen instalaciones o sistemas principales",
+      "B": "Es el proceso para identificar procesos críticos y recursos, definiendo el RTO y el RPO",
+      "C": "Porque los planes deben probarse para verificar que funcionan y que los equipos están preparados",
+      "D": "Garantiza que el banco pueda sobrevivir a catástrofes, mantener la confianza del cliente y restaurar servicios rápidamente"
+    },
+    "correct": "A"
+  },
+  {
+    "id": 58,
+    "question": "¿Qué es un Análisis de Impacto al Negocio (BIA) y qué métricas define?",
+    "options": {
+      "A": "Porque los planes deben probarse para verificar que funcionan y que los equipos están preparados",
+      "B": "Es el proceso para identificar procesos críticos y recursos, definiendo el RTO y el RPO",
+      "C": "Garantiza que el banco pueda sobrevivir a catástrofes, mantener la confianza del cliente y restaurar servicios rápidamente",
+      "D": "Crear planes técnicos de recuperación ante desastres con infraestructura, datos y pasos documentados para cada servicio crítico"
+    },
+    "correct": "B"
+  },
+  {
+    "id": 59,
+    "question": "¿Por qué la Norma de Continuidad de Negocio exige pruebas periódicas de recuperación?",
+    "options": {
+      "A": "Garantiza que el banco pueda sobrevivir a catástrofes, mantener la confianza del cliente y restaurar servicios rápidamente",
+      "B": "Crear planes técnicos de recuperación ante desastres con infraestructura, datos y pasos documentados para cada servicio crítico",
+      "C": "Porque los planes deben probarse para verificar que funcionan y que los equipos están preparados",
+      "D": "Porque cualquier cambio en la arquitectura o dependencias debe reflejarse inmediatamente para asegurar una recuperación precisa"
+    },
+    "correct": "C"
+  },
+  {
+    "id": 60,
+    "question": "¿Cómo apoya la Norma de Continuidad de Negocio a la resiliencia?",
+    "options": {
+      "A": "Crear planes técnicos de recuperación ante desastres con infraestructura, datos y pasos documentados para cada servicio crítico",
+      "B": "Porque cualquier cambio en la arquitectura o dependencias debe reflejarse inmediatamente para asegurar una recuperación precisa",
+      "C": "Que se realicen pruebas periódicas para validar los planes y entrenar a los equipos",
+      "D": "Garantiza que el banco pueda sobrevivir a catástrofes, mantener la confianza del cliente y restaurar servicios rápidamente"
+    },
+    "correct": "D"
+  },
+  {
+    "id": 61,
+    "question": "¿Cuál es el objetivo de la Norma de Continuidad de Servicios TIC?",
+    "options": {
+      "A": "Crear planes técnicos de recuperación ante desastres con infraestructura, datos y pasos documentados para cada servicio crítico",
+      "B": "Porque cualquier cambio en la arquitectura o dependencias debe reflejarse inmediatamente para asegurar una recuperación precisa",
+      "C": "Que se realicen pruebas periódicas para validar los planes y entrenar a los equipos",
+      "D": "Porque asegura un inventario detallado y un mapa de dependencias para soportar operaciones, gestión de incidentes y planificación de cambios"
+    },
+    "correct": "A"
+  },
+  {
+    "id": 62,
+    "question": "¿Por qué deben mantenerse actualizados los runbooks de recuperación?",
+    "options": {
+      "A": "Que se realicen pruebas periódicas para validar los planes y entrenar a los equipos",
+      "B": "Porque cualquier cambio en la arquitectura o dependencias debe reflejarse inmediatamente para asegurar una recuperación precisa",
+      "C": "Porque asegura un inventario detallado y un mapa de dependencias para soportar operaciones, gestión de incidentes y planificación de cambios",
+      "D": "Permite identificar qué aplicaciones dependen de un componente antes de modificarlo y comunicar a los equipos afectados"
+    },
+    "correct": "B"
+  },
+  {
+    "id": 63,
+    "question": "¿Qué exige la Norma de Continuidad de Servicios sobre las pruebas de DRP?",
+    "options": {
+      "A": "Porque asegura un inventario detallado y un mapa de dependencias para soportar operaciones, gestión de incidentes y planificación de cambios",
+      "B": "Permite identificar qué aplicaciones dependen de un componente antes de modificarlo y comunicar a los equipos afectados",
+      "C": "Que se realicen pruebas periódicas para validar los planes y entrenar a los equipos",
+      "D": "Garantizar que se realicen backups periódicos de datos críticos y que se puedan restaurar de forma fiable"
+    },
+    "correct": "C"
+  },
+  {
+    "id": 64,
+    "question": "¿Por qué es importante la Norma de Gestión de Activos TI (CMDB Operacional)?",
+    "options": {
+      "A": "Permite identificar qué aplicaciones dependen de un componente antes de modificarlo y comunicar a los equipos afectados",
+      "B": "Garantizar que se realicen backups periódicos de datos críticos y que se puedan restaurar de forma fiable",
+      "C": "Para validar la integridad y viabilidad de las copias de seguridad",
+      "D": "Porque asegura un inventario detallado y un mapa de dependencias para soportar operaciones, gestión de incidentes y planificación de cambios"
+    },
+    "correct": "D"
+  },
+  {
+    "id": 65,
+    "question": "¿Cómo ayuda la CMDB a analizar el impacto de cambios?",
+    "options": {
+      "A": "Permite identificar qué aplicaciones dependen de un componente antes de modificarlo y comunicar a los equipos afectados",
+      "B": "Garantizar que se realicen backups periódicos de datos críticos y que se puedan restaurar de forma fiable",
+      "C": "Para validar la integridad y viabilidad de las copias de seguridad",
+      "D": "Permiten recuperar datos tras ataques destructivos, fallos técnicos o errores humanos"
+    },
+    "correct": "A"
+  },
+  {
+    "id": 66,
+    "question": "¿Cuál es el objetivo de la Norma de Copias de Respaldo y Restauraciones?",
+    "options": {
+      "A": "Para validar la integridad y viabilidad de las copias de seguridad",
+      "B": "Garantizar que se realicen backups periódicos de datos críticos y que se puedan restaurar de forma fiable",
+      "C": "Permiten recuperar datos tras ataques destructivos, fallos técnicos o errores humanos",
+      "D": "Restaurar rápidamente los servicios de TI tras interrupciones no planificadas, abarcando detección, diagnóstico, escalado y resolución"
+    },
+    "correct": "B"
+  },
+  {
+    "id": 67,
+    "question": "¿Por qué son necesarias las pruebas de restauración de backups?",
+    "options": {
+      "A": "Permiten recuperar datos tras ataques destructivos, fallos técnicos o errores humanos",
+      "B": "Restaurar rápidamente los servicios de TI tras interrupciones no planificadas, abarcando detección, diagnóstico, escalado y resolución",
+      "C": "Para validar la integridad y viabilidad de las copias de seguridad",
+      "D": "Para asegurar su manejo adecuado asignando criticidad y priorizándolas según el impacto en el negocio"
+    },
+    "correct": "C"
+  },
+  {
+    "id": 68,
+    "question": "¿Cómo contribuyen las copias de respaldo a la resiliencia?",
+    "options": {
+      "A": "Restaurar rápidamente los servicios de TI tras interrupciones no planificadas, abarcando detección, diagnóstico, escalado y resolución",
+      "B": "Para asegurar su manejo adecuado asignando criticidad y priorizándolas según el impacto en el negocio",
+      "C": "Identificar la causa raíz y definir acciones para evitar que se repita",
+      "D": "Permiten recuperar datos tras ataques destructivos, fallos técnicos o errores humanos"
+    },
+    "correct": "D"
+  },
+  {
+    "id": 69,
+    "question": "¿Cuál es el objetivo de la Norma de Gestión de Incidencias TI?",
+    "options": {
+      "A": "Restaurar rápidamente los servicios de TI tras interrupciones no planificadas, abarcando detección, diagnóstico, escalado y resolución",
+      "B": "Para asegurar su manejo adecuado asignando criticidad y priorizándolas según el impacto en el negocio",
+      "C": "Identificar la causa raíz y definir acciones para evitar que se repita",
+      "D": "Reduce el MTTR, fomenta la mejora continua y fortalece los sistemas contra futuras fallas"
+    },
+    "correct": "A"
+  },
+  {
+    "id": 70,
+    "question": "¿Por qué se deben registrar y priorizar todas las incidencias?",
+    "options": {
+      "A": "Identificar la causa raíz y definir acciones para evitar que se repita",
+      "B": "Para asegurar su manejo adecuado asignando criticidad y priorizándolas según el impacto en el negocio",
+      "C": "Reduce el MTTR, fomenta la mejora continua y fortalece los sistemas contra futuras fallas",
+      "D": "Asegurar que las tareas operativas rutinarias se ejecuten de forma controlada, predecible y preferiblemente automatizada"
+    },
+    "correct": "B"
+  },
+  {
+    "id": 71,
+    "question": "¿Cuál es el propósito del análisis post-incidencia?",
+    "options": {
+      "A": "Reduce el MTTR, fomenta la mejora continua y fortalece los sistemas contra futuras fallas",
+      "B": "Asegurar que las tareas operativas rutinarias se ejecuten de forma controlada, predecible y preferiblemente automatizada",
+      "C": "Identificar la causa raíz y definir acciones para evitar que se repita",
+      "D": "Para documentar los procedimientos de arranque, parada y diagnóstico de servicios, facilitando una operación consistente"
+    },
+    "correct": "C"
+  },
+  {
+    "id": 72,
+    "question": "¿Cómo apoya la gestión de incidencias TI a la resiliencia?",
+    "options": {
+      "A": "Asegurar que las tareas operativas rutinarias se ejecuten de forma controlada, predecible y preferiblemente automatizada",
+      "B": "Para documentar los procedimientos de arranque, parada y diagnóstico de servicios, facilitando una operación consistente",
+      "C": "Reduce errores humanos y aumenta la fiabilidad y eficiencia de las tareas repetitivas",
+      "D": "Reduce el MTTR, fomenta la mejora continua y fortalece los sistemas contra futuras fallas"
+    },
+    "correct": "D"
+  },
+  {
+    "id": 73,
+    "question": "¿Cuál es el objetivo de la Norma de Operación TI?",
+    "options": {
+      "A": "Asegurar que las tareas operativas rutinarias se ejecuten de forma controlada, predecible y preferiblemente automatizada",
+      "B": "Para documentar los procedimientos de arranque, parada y diagnóstico de servicios, facilitando una operación consistente",
+      "C": "Reduce errores humanos y aumenta la fiabilidad y eficiencia de las tareas repetitivas",
+      "D": "Porque reduce incidentes causados por errores humanos y proporciona una plataforma estable para los servicios al cliente"
+    },
+    "correct": "A"
+  },
+  {
+    "id": 74,
+    "question": "¿Por qué deben crearse runbooks para las tareas operativas?",
+    "options": {
+      "A": "Reduce errores humanos y aumenta la fiabilidad y eficiencia de las tareas repetitivas",
+      "B": "Para documentar los procedimientos de arranque, parada y diagnóstico de servicios, facilitando una operación consistente",
+      "C": "Porque reduce incidentes causados por errores humanos y proporciona una plataforma estable para los servicios al cliente",
+      "D": "Observar continuamente la salud y el rendimiento de los servicios para detectar problemas antes de que impacten al usuario"
+    },
+    "correct": "B"
+  },
+  {
+    "id": 75,
+    "question": "¿Cómo ayuda la automatización en la operación TI?",
+    "options": {
+      "A": "Porque reduce incidentes causados por errores humanos y proporciona una plataforma estable para los servicios al cliente",
+      "B": "Observar continuamente la salud y el rendimiento de los servicios para detectar problemas antes de que impacten al usuario",
+      "C": "Reduce errores humanos y aumenta la fiabilidad y eficiencia de las tareas repetitivas",
+      "D": "Para concentrarse en métricas que realmente indiquen la salud del servicio"
+    },
+    "correct": "C"
+  },
+  {
+    "id": 76,
+    "question": "¿Por qué es importante la operación predecible para la resiliencia?",
+    "options": {
+      "A": "Observar continuamente la salud y el rendimiento de los servicios para detectar problemas antes de que impacten al usuario",
+      "B": "Para concentrarse en métricas que realmente indiquen la salud del servicio",
+      "C": "Disparar alertas proactivas antes de que el servicio falle por completo, permitiendo acciones preventivas",
+      "D": "Porque reduce incidentes causados por errores humanos y proporciona una plataforma estable para los servicios al cliente"
+    },
+    "correct": "D"
+  },
+  {
+    "id": 77,
+    "question": "¿Cuál es el objetivo de la Norma de Monitorización TI?",
+    "options": {
+      "A": "Observar continuamente la salud y el rendimiento de los servicios para detectar problemas antes de que impacten al usuario",
+      "B": "Para concentrarse en métricas que realmente indiquen la salud del servicio",
+      "C": "Disparar alertas proactivas antes de que el servicio falle por completo, permitiendo acciones preventivas",
+      "D": "Presentan las métricas de manera visual para que los equipos entiendan rápidamente el estado del servicio"
+    },
+    "correct": "A"
+  },
+  {
+    "id": 78,
+    "question": "¿Por qué se definen indicadores clave de rendimiento (KPIs) en la monitorización?",
+    "options": {
+      "A": "Disparar alertas proactivas antes de que el servicio falle por completo, permitiendo acciones preventivas",
+      "B": "Para concentrarse en métricas que realmente indiquen la salud del servicio",
+      "C": "Presentan las métricas de manera visual para que los equipos entiendan rápidamente el estado del servicio",
+      "D": "Porque detecta problemas en sus fases iniciales, facilitando soluciones rápidas y proporcionando datos históricos para análisis"
+    },
+    "correct": "B"
+  },
+  {
+    "id": 79,
+    "question": "¿Cuál es el propósito de establecer umbrales y alertas en la monitorización?",
+    "options": {
+      "A": "Presentan las métricas de manera visual para que los equipos entiendan rápidamente el estado del servicio",
+      "B": "Porque detecta problemas en sus fases iniciales, facilitando soluciones rápidas y proporcionando datos históricos para análisis",
+      "C": "Disparar alertas proactivas antes de que el servicio falle por completo, permitiendo acciones preventivas",
+      "D": "Planificar y gestionar la capacidad de recursos de TI para satisfacer la demanda actual y futura de forma eficiente"
+    },
+    "correct": "C"
+  },
+  {
+    "id": 80,
+    "question": "¿Cómo ayudan los dashboards en la monitorización?",
+    "options": {
+      "A": "Porque detecta problemas en sus fases iniciales, facilitando soluciones rápidas y proporcionando datos históricos para análisis",
+      "B": "Planificar y gestionar la capacidad de recursos de TI para satisfacer la demanda actual y futura de forma eficiente",
+      "C": "Para ayudar a los planificadores de capacidad a entender el impacto de nuevas aplicaciones y preparar el aprovisionamiento",
+      "D": "Presentan las métricas de manera visual para que los equipos entiendan rápidamente el estado del servicio"
+    },
+    "correct": "D"
+  },
+  {
+    "id": 81,
+    "question": "¿Por qué la monitorización proactiva mejora la resiliencia?",
+    "options": {
+      "A": "Porque detecta problemas en sus fases iniciales, facilitando soluciones rápidas y proporcionando datos históricos para análisis",
+      "B": "Planificar y gestionar la capacidad de recursos de TI para satisfacer la demanda actual y futura de forma eficiente",
+      "C": "Para ayudar a los planificadores de capacidad a entender el impacto de nuevas aplicaciones y preparar el aprovisionamiento",
+      "D": "Verificar que la aplicación escala como se espera y conocer sus límites"
+    },
+    "correct": "A"
+  },
+  {
+    "id": 82,
+    "question": "¿Cuál es el objetivo de la Norma de Capacidad TI?",
+    "options": {
+      "A": "Para ayudar a los planificadores de capacidad a entender el impacto de nuevas aplicaciones y preparar el aprovisionamiento",
+      "B": "Planificar y gestionar la capacidad de recursos de TI para satisfacer la demanda actual y futura de forma eficiente",
+      "C": "Verificar que la aplicación escala como se espera y conocer sus límites",
+      "D": "Previene caídas por saturación y optimiza costos evitando sobre e infraaprovisionamiento"
+    },
+    "correct": "B"
+  },
+  {
+    "id": 83,
+    "question": "¿Por qué deben los desarrolladores proporcionar estimaciones de consumo de recursos?",
+    "options": {
+      "A": "Verificar que la aplicación escala como se espera y conocer sus límites",
+      "B": "Previene caídas por saturación y optimiza costos evitando sobre e infraaprovisionamiento",
+      "C": "Para ayudar a los planificadores de capacidad a entender el impacto de nuevas aplicaciones y preparar el aprovisionamiento",
+      "D": "Definir principios para construir sistemas que sigan funcionando aunque fallen componentes individuales"
+    },
+    "correct": "C"
+  },
+  {
+    "id": 84,
+    "question": "¿Qué utilidad tienen las pruebas de carga y estrés en la planificación de capacidad?",
+    "options": {
+      "A": "Previene caídas por saturación y optimiza costos evitando sobre e infraaprovisionamiento",
+      "B": "Definir principios para construir sistemas que sigan funcionando aunque fallen componentes individuales",
+      "C": "Para poder ejecutarse en múltiples instancias simultáneamente y facilitar el failover",
+      "D": "Verificar que la aplicación escala como se espera y conocer sus límites"
+    },
+    "correct": "D"
+  },
+  {
+    "id": 85,
+    "question": "¿Cómo ayuda la gestión de capacidad a la resiliencia?",
+    "options": {
+      "A": "Previene caídas por saturación y optimiza costos evitando sobre e infraaprovisionamiento",
+      "B": "Definir principios para construir sistemas que sigan funcionando aunque fallen componentes individuales",
+      "C": "Para poder ejecutarse en múltiples instancias simultáneamente y facilitar el failover",
+      "D": "Redirige el tráfico al componente redundante sin intervención manual, reduciendo el tiempo de inactividad"
+    },
+    "correct": "A"
+  },
+  {
+    "id": 86,
+    "question": "¿Cuál es el objetivo de la Norma de Alta Disponibilidad TI?",
+    "options": {
+      "A": "Para poder ejecutarse en múltiples instancias simultáneamente y facilitar el failover",
+      "B": "Definir principios para construir sistemas que sigan funcionando aunque fallen componentes individuales",
+      "C": "Redirige el tráfico al componente redundante sin intervención manual, reduciendo el tiempo de inactividad",
+      "D": "Ofrece servicio ininterrumpido, reduce la carga operativa y construye sistemas robustos y autocurativos"
+    },
+    "correct": "B"
+  },
+  {
+    "id": 87,
+    "question": "¿Por qué las aplicaciones deben ser stateless en arquitecturas de alta disponibilidad?",
+    "options": {
+      "A": "Redirige el tráfico al componente redundante sin intervención manual, reduciendo el tiempo de inactividad",
+      "B": "Ofrece servicio ininterrumpido, reduce la carga operativa y construye sistemas robustos y autocurativos",
+      "C": "Para poder ejecutarse en múltiples instancias simultáneamente y facilitar el failover",
+      "D": "Validar proactivamente la capacidad para resistir, responder y recuperarse de escenarios disruptivos mediante pruebas realistas"
+    },
+    "correct": "C"
+  },
+  {
+    "id": 88,
+    "question": "¿Cuál es el beneficio de la detección de fallos y failover automático?",
+    "options": {
+      "A": "Ofrece servicio ininterrumpido, reduce la carga operativa y construye sistemas robustos y autocurativos",
+      "B": "Validar proactivamente la capacidad para resistir, responder y recuperarse de escenarios disruptivos mediante pruebas realistas",
+      "C": "Porque deben simular situaciones plausibles del sector financiero, como ransomware o la caída de un proveedor de nube",
+      "D": "Redirige el tráfico al componente redundante sin intervención manual, reduciendo el tiempo de inactividad"
+    },
+    "correct": "D"
+  },
+  {
+    "id": 89,
+    "question": "¿Cómo mejora la alta disponibilidad la resiliencia?",
+    "options": {
+      "A": "Ofrece servicio ininterrumpido, reduce la carga operativa y construye sistemas robustos y autocurativos",
+      "B": "Validar proactivamente la capacidad para resistir, responder y recuperarse de escenarios disruptivos mediante pruebas realistas",
+      "C": "Porque deben simular situaciones plausibles del sector financiero, como ransomware o la caída de un proveedor de nube",
+      "D": "Realizar pruebas controladas que provocan fallos aleatorios para observar el comportamiento del sistema y mejorarlo"
+    },
+    "correct": "A"
+  },
+  {
+    "id": 90,
+    "question": "¿Cuál es el objetivo de la Norma de pruebas de resiliencia operativa digital?",
+    "options": {
+      "A": "Porque deben simular situaciones plausibles del sector financiero, como ransomware o la caída de un proveedor de nube",
+      "B": "Validar proactivamente la capacidad para resistir, responder y recuperarse de escenarios disruptivos mediante pruebas realistas",
+      "C": "Realizar pruebas controladas que provocan fallos aleatorios para observar el comportamiento del sistema y mejorarlo",
+      "D": "Porque conlleva planes de acción concretos para corregir las debilidades identificadas"
+    },
+    "correct": "B"
+  },
+  {
+    "id": 91,
+    "question": "¿Por qué las pruebas de resiliencia deben basarse en escenarios de amenazas reales?",
+    "options": {
+      "A": "Realizar pruebas controladas que provocan fallos aleatorios para observar el comportamiento del sistema y mejorarlo",
+      "B": "Porque conlleva planes de acción concretos para corregir las debilidades identificadas",
+      "C": "Porque deben simular situaciones plausibles del sector financiero, como ransomware o la caída de un proveedor de nube",
+      "D": "Entrenan a los equipos para responder bajo presión y reducen el miedo e incertidumbre en incidentes reales"
+    },
+    "correct": "C"
+  },
+  {
+    "id": 92,
+    "question": "¿Qué propósito tiene el Chaos Engineering en las pruebas de resiliencia?",
+    "options": {
+      "A": "Porque conlleva planes de acción concretos para corregir las debilidades identificadas",
+      "B": "Entrenan a los equipos para responder bajo presión y reducen el miedo e incertidumbre en incidentes reales",
+      "C": "Gestionar proactivamente el ciclo de vida tecnológico para evitar riesgos de operar con hardware o software obsoleto",
+      "D": "Realizar pruebas controladas que provocan fallos aleatorios para observar el comportamiento del sistema y mejorarlo"
+    },
+    "correct": "D"
+  },
+  {
+    "id": 93,
+    "question": "¿Por qué es importante analizar las lecciones aprendidas después de las pruebas de resiliencia?",
+    "options": {
+      "A": "Porque conlleva planes de acción concretos para corregir las debilidades identificadas",
+      "B": "Entrenan a los equipos para responder bajo presión y reducen el miedo e incertidumbre en incidentes reales",
+      "C": "Gestionar proactivamente el ciclo de vida tecnológico para evitar riesgos de operar con hardware o software obsoleto",
+      "D": "Para evitar adoptar versiones sin soporte y prevenir riesgos de obsolescencia desde el inicio"
+    },
+    "correct": "A"
+  },
+  {
+    "id": 94,
+    "question": "¿Cómo construyen las pruebas de resiliencia confianza y memoria muscular en los equipos?",
+    "options": {
+      "A": "Gestionar proactivamente el ciclo de vida tecnológico para evitar riesgos de operar con hardware o software obsoleto",
+      "B": "Entrenan a los equipos para responder bajo presión y reducen el miedo e incertidumbre en incidentes reales",
+      "C": "Para evitar adoptar versiones sin soporte y prevenir riesgos de obsolescencia desde el inicio",
+      "D": "Realizar un análisis de riesgo y planificar su actualización, migración o reemplazo"
+    },
+    "correct": "B"
+  },
+  {
+    "id": 95,
+    "question": "¿Cuál es el objetivo de la Norma de Gestión de Obsolescencia de activos hardware y software?",
+    "options": {
+      "A": "Para evitar adoptar versiones sin soporte y prevenir riesgos de obsolescencia desde el inicio",
+      "B": "Realizar un análisis de riesgo y planificar su actualización, migración o reemplazo",
+      "C": "Gestionar proactivamente el ciclo de vida tecnológico para evitar riesgos de operar con hardware o software obsoleto",
+      "D": "Documentar el riesgo, obtener aprobación directiva y definir controles compensatorios temporales"
+    },
+    "correct": "C"
+  },
+  {
+    "id": 96,
+    "question": "¿Por qué deben los desarrolladores usar versiones LTS de software?",
+    "options": {
+      "A": "Realizar un análisis de riesgo y planificar su actualización, migración o reemplazo",
+      "B": "Documentar el riesgo, obtener aprobación directiva y definir controles compensatorios temporales",
+      "C": "Reduce vulnerabilidades por software sin soporte y asegura continuidad de parches",
+      "D": "Para evitar adoptar versiones sin soporte y prevenir riesgos de obsolescencia desde el inicio"
+    },
+    "correct": "D"
+  },
+  {
+    "id": 97,
+    "question": "¿Qué se debe hacer cuando un componente se acerca a su fin de soporte?",
+    "options": {
+      "A": "Realizar un análisis de riesgo y planificar su actualización, migración o reemplazo",
+      "B": "Documentar el riesgo, obtener aprobación directiva y definir controles compensatorios temporales",
+      "C": "Reduce vulnerabilidades por software sin soporte y asegura continuidad de parches",
+      "D": "Porque el modelo de gobernanza garantiza coherencia y seguridad en el desarrollo, y todas las normas específicas (seguridad, testing, SDLC) derivan de él, creando un ecosistema profesional y seguro"
+    },
+    "correct": "A"
+  },
+  {
+    "id": 98,
+    "question": "¿Qué implica el proceso de excepción cuando una actualización no es viable a corto plazo?",
+    "options": {
+      "A": "Reduce vulnerabilidades por software sin soporte y asegura continuidad de parches",
+      "B": "Documentar el riesgo, obtener aprobación directiva y definir controles compensatorios temporales",
+      "C": "Porque el modelo de gobernanza garantiza coherencia y seguridad en el desarrollo, y todas las normas específicas (seguridad, testing, SDLC) derivan de él, creando un ecosistema profesional y seguro",
+      "D": "Porque el desconocimiento de las normas puede ocasionar errores de diseño, mala calidad, vulnerabilidades, retrasos por retrabajo y sanciones regulatorias"
+    },
+    "correct": "B"
+  },
+  {
+    "id": 99,
+    "question": "¿Cómo contribuye la gestión de obsolescencia a la resiliencia?",
+    "options": {
+      "A": "Porque el modelo de gobernanza garantiza coherencia y seguridad en el desarrollo, y todas las normas específicas (seguridad, testing, SDLC) derivan de él, creando un ecosistema profesional y seguro",
+      "B": "Porque el desconocimiento de las normas puede ocasionar errores de diseño, mala calidad, vulnerabilidades, retrasos por retrabajo y sanciones regulatorias",
+      "C": "Reduce vulnerabilidades por software sin soporte y asegura continuidad de parches",
+      "D": "La Comisión Nacional Bancaria y de Valores (CNBV)"
+    },
+    "correct": "C"
+  },
+  {
+    "id": 100,
+    "question": "¿Por qué los desarrolladores deben seguir las normas de gobernanza, seguridad y resiliencia al construir software en BBVA?",
+    "options": {
+      "A": "Porque el desconocimiento de las normas puede ocasionar errores de diseño, mala calidad, vulnerabilidades, retrasos por retrabajo y sanciones regulatorias",
+      "B": "La Comisión Nacional Bancaria y de Valores (CNBV)",
+      "C": "Garantizar el buen funcionamiento de los sistemas de pago y emitir regulaciones de ciberseguridad e infraestructura tecnológica",
+      "D": "Porque el modelo de gobernanza garantiza coherencia y seguridad en el desarrollo, y todas las normas específicas (seguridad, testing, SDLC) derivan de él, creando un ecosistema profesional y seguro"
+    },
+    "correct": "D"
+  }
+]
